@@ -1,6 +1,16 @@
 {
- "genere_le": "2026-12-01T04:57:08+00:00",
+ "genere_le": "2026-12-02T04:58:08+00:00",
  "journal": [
+  {
+   "date": "2026-12-02",
+   "nouvelles": [
+    "notaires:2112288",
+    "notaires:2112277",
+    "bienici:entities-1043027-3972782",
+    "paruvendu:1298113811A1KIVHTE000"
+   ],
+   "vendues": []
+  },
   {
    "date": "2026-12-01",
    "nouvelles": [
@@ -97,14 +107,6 @@
    "date": "2026-11-18",
    "nouvelles": [
     "bienici:safti-1-1742070"
-   ],
-   "vendues": []
-  },
-  {
-   "date": "2026-11-17",
-   "nouvelles": [
-    "notaires:2106579",
-    "paruvendu:1297500723A1KIVHTE000"
    ],
    "vendues": []
   }
@@ -552,7 +554,7 @@
    "photo_url": "https://file.bienici.com/photo/iad-france-1911926_images.playiad.com_property_broadcast_2026_11_25_01a214797e85a1964034f60e38a3e6f1.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-11-05T04:54:39+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 13500.0,
    "historique_prix": [
     {
@@ -710,7 +712,7 @@
    "photo_url": "https://file.bienici.com/photo/dr-house-immo-1-1145430_images.drhouse-immo.com_images_full_HD_filigrane_1_bandeau_1_5_1_vente_145430_1.jpg_1790861314",
    "date_publication": "2026-10-01",
    "premiere_vue": "2026-10-14T08:53:52+00:00",
-   "derniere_vue": "2026-12-01T04:53:25+00:00",
+   "derniere_vue": "2026-12-02T04:54:08+00:00",
    "prix_initial": 7000.0,
    "historique_prix": [
     {
@@ -896,7 +898,7 @@
    "photo_url": "https://file.bienici.com/photo/iad-france-2001618_images.playiad.com_property_broadcast_2026_04_17_019d9a9c4ba527cf23af93caa9fd6889.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-11-16T04:54:08+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 4900.0,
    "historique_prix": [
     {
@@ -1122,6 +1124,257 @@
    }
   },
   {
+   "id": "bienici:hektor-agencesancelin-2961",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/hektor-agencesancelin-2961",
+   "titre": "Parcelle de Forêt de 16 376 m2",
+   "description": "Agence Ancelin Missillac vous propose, en Exclusivité, à MISSILLAC : Situé à 5 min de Missillac et 10 min de Pontchâteau, une parcelle de Forêt de 16 371 m2, avec une pettite Mare.<br> David Guarinos - Agent Commercial RCS : 515 136893 000 36.<br>Cette annonce vous est proposée par M. David GUARINOS -  - NoRSAC: R.C.S. St Nazaire no 515 136 893, Enregistré à  de St Nazaire<br>",
+   "prix": 8000.0,
+   "surface_m2": 16376.0,
+   "prix_m2": 0.49,
+   "departement": "44",
+   "commune": "Missillac",
+   "code_insee": "44098",
+   "code_postal": "44780",
+   "lat": 47.48405657766908,
+   "lon": -2.229016016556834,
+   "precision_geo": null,
+   "ref_cadastrale": null,
+   "typologie": "etang",
+   "mode_vente": "gre_a_gre",
+   "photo_url": "https://file.bienici.com/photo/hektor-agencesancelin-2961_dreffeacimmo.staticlbi.com_original_images_biens_1_dc692bb6da53bed2b981a3c08a0f546e_photo_58308e18e5adafb7089039081449fe29.jpg",
+   "date_publication": "2026-11-30",
+   "premiere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
+   "prix_initial": 8000.0,
+   "historique_prix": [
+    {
+     "date": "2026-12-01",
+     "prix": 8000.0
+    }
+   ],
+   "score": 61.2,
+   "s_decote": 30.0,
+   "s_mutation": 10.5,
+   "s_acces": 12.0,
+   "s_rarete": 8.7,
+   "confiance": "moyenne",
+   "explications": [
+    "Décote : 0.49 €/m² contre une médiane DVF de 73.28 €/m² (commune, 11 ventes) soit 1 % du marché.",
+    "Mutation : position connue à la commune seulement, facteur neutre (localiser la parcelle pour affiner).",
+    "Accès : voie publique (route empierrée) à 60 m.",
+    "Rareté : littoral à 20 km.",
+    "Rareté : Saint-Nazaire à 23 km."
+   ],
+   "alertes": [],
+   "urbanisme": {
+    "parcelle_idu": "44098000ZE0174",
+    "section": "ZE",
+    "contenance_m2": 6936.0,
+    "zone_plu": "Aa",
+    "type_zone": "A",
+    "doc_urbanisme": "PLU",
+    "dist_zone_u_m": null,
+    "dist_zone_au_m": null,
+    "oap_proche_m": null,
+    "prescriptions": [],
+    "servitudes": []
+   },
+   "environnement": {
+    "natura2000": 0,
+    "znieff": 0,
+    "ppr_inondation": [],
+    "azi": [],
+    "risques_commune": [
+     "Inondation",
+     "Par une crue à débordement lent de cours d'eau",
+     "Par ruissellement et coulée de boue",
+     "Mouvement de terrain",
+     "Tassements différentiels",
+     "Séisme",
+     "Phénomène lié à l'atmosphère",
+     "Tempête et grains (vent)",
+     "Foudre",
+     "Grêle",
+     "Neige et pluies verglaçantes",
+     "Radon",
+     "Rupture de barrage",
+     "Transport de marchandises dangereuses",
+     "Engins de guerre"
+    ],
+    "dist_littoral_km": 19.8,
+    "agglo_proche": "Saint-Nazaire",
+    "dist_agglo_km": 23.4,
+    "dist_route_m": 60.0,
+    "nature_route": "Route empierrée"
+   },
+   "dvf": {
+    "niveau": "commune",
+    "n": 11,
+    "p25_m2": 68.1,
+    "mediane_m2": 73.28,
+    "p75_m2": 78.82,
+    "ventes": [
+     {
+      "id_mutation": "2025-583762",
+      "code_insee": "44098",
+      "date": "2025-01-23",
+      "valeur": 30000.0,
+      "surface_m2": 226.0,
+      "prix_m2": 132.743,
+      "typologie": "loisir",
+      "nature": "terrains d'agrÃ©ment",
+      "section": "YM",
+      "id_parcelle": "44098000YM0274",
+      "lat": 47.481713,
+      "lon": -2.151281
+     },
+     {
+      "id_mutation": "2023-624040",
+      "code_insee": "44098",
+      "date": "2023-11-14",
+      "valeur": 98000.0,
+      "surface_m2": 1375.0,
+      "prix_m2": 71.273,
+      "typologie": "loisir",
+      "nature": "jardins",
+      "section": "YC",
+      "id_parcelle": "44098000YC0194",
+      "lat": 47.473816,
+      "lon": -2.166053
+     },
+     {
+      "id_mutation": "2023-622486",
+      "code_insee": "44098",
+      "date": "2023-09-21",
+      "valeur": 110000.0,
+      "surface_m2": 1501.0,
+      "prix_m2": 73.284,
+      "typologie": "loisir",
+      "nature": "jardins",
+      "section": "ZR",
+      "id_parcelle": "44098000ZR0420",
+      "lat": 47.457821,
+      "lon": -2.203169
+     },
+     {
+      "id_mutation": "2023-622376",
+      "code_insee": "44098",
+      "date": "2023-09-19",
+      "valeur": 80000.0,
+      "surface_m2": 1173.0,
+      "prix_m2": 68.201,
+      "typologie": "loisir",
+      "nature": "terrains d'agrÃ©ment",
+      "section": "YK",
+      "id_parcelle": "44098000YK0158",
+      "lat": 47.48666,
+      "lon": -2.153657
+     },
+     {
+      "id_mutation": "2023-619077",
+      "code_insee": "44098",
+      "date": "2023-05-31",
+      "valeur": 518028.0,
+      "surface_m2": 5360.0,
+      "prix_m2": 96.647,
+      "typologie": "loisir",
+      "nature": "jardins",
+      "section": "ZI",
+      "id_parcelle": "44098000ZI0057",
+      "lat": 47.474578,
+      "lon": -2.218675
+     },
+     {
+      "id_mutation": "2023-617753",
+      "code_insee": "44098",
+      "date": "2023-04-21",
+      "valeur": 65000.0,
+      "surface_m2": 784.0,
+      "prix_m2": 82.908,
+      "typologie": "loisir",
+      "nature": "terrains d'agrÃ©ment",
+      "section": "YA",
+      "id_parcelle": "44098000YA0440",
+      "lat": 47.466519,
+      "lon": -2.17744
+     },
+     {
+      "id_mutation": "2022-764137",
+      "code_insee": "44098",
+      "date": "2022-06-20",
+      "valeur": 75820.0,
+      "surface_m2": 1115.0,
+      "prix_m2": 68.0,
+      "typologie": "loisir",
+      "nature": "terrains d'agrÃ©ment",
+      "section": "YM",
+      "id_parcelle": "44098000YM0266",
+      "lat": null,
+      "lon": null
+     },
+     {
+      "id_mutation": "2021-788149",
+      "code_insee": "44098",
+      "date": "2021-12-22",
+      "valeur": 50000.0,
+      "surface_m2": 669.0,
+      "prix_m2": 74.738,
+      "typologie": "loisir",
+      "nature": "jardins",
+      "section": "YH",
+      "id_parcelle": "44098000YH0296",
+      "lat": 47.482968,
+      "lon": -2.157864
+     },
+     {
+      "id_mutation": "2021-786842",
+      "code_insee": "44098",
+      "date": "2021-12-03",
+      "valeur": 25000.0,
+      "surface_m2": 340.0,
+      "prix_m2": 73.529,
+      "typologie": "loisir",
+      "nature": "jardins,terrains a bÃ¢tir",
+      "section": "YH",
+      "id_parcelle": "44098000YH0047",
+      "lat": 47.484734,
+      "lon": -2.159042
+     },
+     {
+      "id_mutation": "2021-784684",
+      "code_insee": "44098",
+      "date": "2021-10-07",
+      "valeur": 60000.0,
+      "surface_m2": 896.0,
+      "prix_m2": 66.964,
+      "typologie": "loisir",
+      "nature": "jardins",
+      "section": "YM",
+      "id_parcelle": "44098000YM0163",
+      "lat": 47.482052,
+      "lon": -2.14718
+     }
+    ]
+   },
+   "erreurs_enrichissement": [],
+   "note": "",
+   "suivi": "",
+   "favori": false,
+   "adresse_saisie": "",
+   "contact": {
+    "type": "pro",
+    "nom": null,
+    "agence": "Agences Ancelin - GUARINOS David",
+    "telephone": "06 25 46 21 87",
+    "email": null,
+    "adresse": "44530 Drefféac",
+    "site": "https://www.agencesancelin.fr/i/redac/honoraires?honofor=1",
+    "frais_charge": "purchaser"
+   },
+   "honoraires": null
+  },
+  {
    "id": "bienici:hektor-chantimmo85-8540",
    "source": "bienici",
    "url": "https://www.bienici.com/annonce/vente/hektor-chantimmo85-8540",
@@ -1143,7 +1396,7 @@
    "photo_url": "https://file.bienici.com/photo/hektor-chantimmo85-8540_chantimmo.staticlbi.com_original_images_biens_1_6c09d3dd4adacedecae54d8ea284c222_9c83372b5907cce6202dc1b64f2d37a5.jpg",
    "date_publication": "2026-09-25",
    "premiere_vue": "2026-10-14T08:53:39+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 11000.0,
    "historique_prix": [
     {
@@ -1230,6 +1483,135 @@
     "frais_charge": "purchaser"
    },
    "honoraires": null
+  },
+  {
+   "id": "notaires:2112277",
+   "source": "notaires",
+   "url": "https://www.immobilier.notaires.fr/fr/annonce-immo/vente/terrain/dolus-le-sec-37/2112277",
+   "titre": "Terrain 626 m² – Dolus-le-Sec",
+   "description": "DOLUS LE SEC terrain à bâtir de 626 m² en centre bourg constructible largeur environ 10,50m.\r\nParcelle N°314 sur le plan.",
+   "prix": 13780.0,
+   "surface_m2": 626.0,
+   "prix_m2": 22.01,
+   "departement": "37",
+   "commune": "Dolus-le-Sec",
+   "code_insee": "37097",
+   "code_postal": "37310",
+   "lat": 47.164971475190946,
+   "lon": 0.890393261169829,
+   "precision_geo": "commune",
+   "ref_cadastrale": null,
+   "typologie": "constructible",
+   "mode_vente": "gre_a_gre",
+   "photo_url": "https://media.immobilier.notaires.fr/inotr/media/29/37034/2112277/ee19a03d_VGA.jpg",
+   "date_publication": "2026-12-01",
+   "premiere_vue": "2026-12-02T04:54:07+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
+   "prix_initial": 13780.0,
+   "historique_prix": [
+    {
+     "date": "2026-12-02",
+     "prix": 13780.0
+    }
+   ],
+   "score": 60.5,
+   "s_decote": 27.9,
+   "s_mutation": 10.5,
+   "s_acces": 16.0,
+   "s_rarete": 6.1,
+   "confiance": "faible",
+   "explications": [
+    "Décote : 22.01 €/m² contre une médiane DVF de 61.59 €/m² (département, 113 ventes) soit 36 % du marché.",
+    "Mutation : position connue à la commune seulement, facteur neutre (localiser la parcelle pour affiner).",
+    "Accès : distance à la voie inconnue.",
+    "Usage : réseaux probablement à proximité (zone urbanisée ≤ 100 m ou annonce).",
+    "Rareté : Tours à 30 km."
+   ],
+   "alertes": [],
+   "urbanisme": {
+    "parcelle_idu": null,
+    "section": null,
+    "contenance_m2": null,
+    "zone_plu": null,
+    "type_zone": null,
+    "doc_urbanisme": null,
+    "dist_zone_u_m": 10.0,
+    "dist_zone_au_m": 8.0,
+    "oap_proche_m": 8,
+    "prescriptions": [],
+    "servitudes": []
+   },
+   "environnement": {
+    "natura2000": null,
+    "znieff": null,
+    "ppr_inondation": [],
+    "azi": [],
+    "risques_commune": [
+     "Séisme"
+    ],
+    "dist_littoral_km": null,
+    "agglo_proche": "Tours",
+    "dist_agglo_km": 29.8,
+    "dist_route_m": null,
+    "nature_route": null
+   },
+   "dvf": {
+    "niveau": "departement",
+    "n": 113,
+    "p25_m2": 48.0,
+    "mediane_m2": 61.59,
+    "p75_m2": 114.71,
+    "ventes": [
+     {
+      "id_mutation": "2023-503931",
+      "code_insee": "37097",
+      "date": "2023-02-20",
+      "valeur": 22000.0,
+      "surface_m2": 552.0,
+      "prix_m2": 39.855,
+      "typologie": "constructible",
+      "nature": "terrains a bÃ¢tir",
+      "section": "0C",
+      "id_parcelle": "370970000C0702",
+      "lat": 47.165772,
+      "lon": 0.890026
+     },
+     {
+      "id_mutation": "2022-635095",
+      "code_insee": "37097",
+      "date": "2022-12-26",
+      "valeur": 29500.0,
+      "surface_m2": 1117.0,
+      "prix_m2": 26.41,
+      "typologie": "constructible",
+      "nature": "terrains a bÃ¢tir",
+      "section": "0C",
+      "id_parcelle": "370970000C0703",
+      "lat": 47.165451,
+      "lon": 0.89022
+     }
+    ]
+   },
+   "erreurs_enrichissement": [],
+   "note": "",
+   "suivi": "",
+   "favori": false,
+   "adresse_saisie": "",
+   "contact": {
+    "type": "notaire",
+    "nom": "Lauren BAILLARD",
+    "agence": "Office notarial (CRPCEN 37034)",
+    "telephone": "02 47 43 40 13",
+    "email": "cormery@ant.notaires.fr",
+    "adresse": "58 Bis rue Nationale, 37320 Cormery",
+    "site": null
+   },
+   "honoraires": {
+    "pct": 6.0,
+    "montant": 780.0,
+    "net": 13000.0,
+    "charge": "acquereur"
+   }
   },
   {
    "id": "notaires:1949960",
@@ -1407,6 +1789,181 @@
    }
   },
   {
+   "id": "notaires:2112288",
+   "source": "notaires",
+   "url": "https://www.immobilier.notaires.fr/fr/annonce-immo/vente/terrain/tauxigny-st-bauld-37/2112288",
+   "titre": "Terrain 14100 m² – Tauxigny-Saint-Bauld",
+   "description": "TAUXIGNY SAINT BAULD Terrain de loisir de 14114m² avec environ 260 mètres de berge au bord de l'échandon. - Prix Hon. Négo Inclus : 8 100 € dont 8,00% Hon. Négo TTC charge acq. Prix Hors Hon. Négo...",
+   "prix": 8100.0,
+   "surface_m2": 14100.0,
+   "prix_m2": 0.57,
+   "departement": "37",
+   "commune": "Tauxigny-Saint-Bauld",
+   "code_insee": "37254",
+   "code_postal": "37310",
+   "lat": 47.20439990519339,
+   "lon": 0.8301018184042809,
+   "precision_geo": "commune",
+   "ref_cadastrale": null,
+   "typologie": "loisir",
+   "mode_vente": "gre_a_gre",
+   "photo_url": "https://media.immobilier.notaires.fr/inotr/media/29/37034/2112288/d443d7d3_VGA.jpg",
+   "date_publication": "2026-12-01",
+   "premiere_vue": "2026-12-02T04:54:06+00:00",
+   "derniere_vue": "2026-12-02T04:54:06+00:00",
+   "prix_initial": 8100.0,
+   "historique_prix": [
+    {
+     "date": "2026-12-02",
+     "prix": 8100.0
+    }
+   ],
+   "score": 60.4,
+   "s_decote": 30.0,
+   "s_mutation": 10.5,
+   "s_acces": 12.0,
+   "s_rarete": 7.9,
+   "confiance": "faible",
+   "explications": [
+    "Décote : 0.57 €/m² contre une médiane DVF de 4.88 €/m² (commune, 5 ventes) soit 12 % du marché.",
+    "Mutation : position connue à la commune seulement, facteur neutre (localiser la parcelle pour affiner).",
+    "Accès : distance à la voie inconnue.",
+    "Rareté : Tours à 24 km."
+   ],
+   "alertes": [
+    {
+     "code": "bord_eau",
+     "libelle": "En bord de cours d'eau : souvent en zone inondable"
+    }
+   ],
+   "urbanisme": {
+    "parcelle_idu": null,
+    "section": null,
+    "contenance_m2": null,
+    "zone_plu": null,
+    "type_zone": null,
+    "doc_urbanisme": null,
+    "dist_zone_u_m": 468.0,
+    "dist_zone_au_m": 881.0,
+    "oap_proche_m": 0,
+    "prescriptions": [],
+    "servitudes": []
+   },
+   "environnement": {
+    "natura2000": null,
+    "znieff": null,
+    "ppr_inondation": [],
+    "azi": [],
+    "risques_commune": [
+     "Séisme"
+    ],
+    "dist_littoral_km": null,
+    "agglo_proche": "Tours",
+    "dist_agglo_km": 23.8,
+    "dist_route_m": null,
+    "nature_route": null
+   },
+   "dvf": {
+    "niveau": "commune",
+    "n": 5,
+    "p25_m2": 3.86,
+    "mediane_m2": 4.88,
+    "p75_m2": 8.9,
+    "ventes": [
+     {
+      "id_mutation": "2025-491181",
+      "code_insee": "37254",
+      "date": "2025-11-26",
+      "valeur": 44000.0,
+      "surface_m2": 1029.0,
+      "prix_m2": 42.76,
+      "typologie": "loisir",
+      "nature": "terrains d'agrÃ©ment",
+      "section": "0B",
+      "id_parcelle": "372542090B0639",
+      "lat": 47.173945,
+      "lon": 0.84269
+     },
+     {
+      "id_mutation": "2025-488202",
+      "code_insee": "37254",
+      "date": "2025-09-23",
+      "valeur": 8000.0,
+      "surface_m2": 1640.0,
+      "prix_m2": 4.878,
+      "typologie": "loisir",
+      "nature": "jardins",
+      "section": "YD",
+      "id_parcelle": "37254000YD0005",
+      "lat": 47.213327,
+      "lon": 0.832232
+     },
+     {
+      "id_mutation": "2024-454508",
+      "code_insee": "37254",
+      "date": "2024-05-16",
+      "valeur": 5000.0,
+      "surface_m2": 562.0,
+      "prix_m2": 8.897,
+      "typologie": "loisir",
+      "nature": "jardins",
+      "section": "YD",
+      "id_parcelle": "37254000YD0003",
+      "lat": 47.213484,
+      "lon": 0.832155
+     },
+     {
+      "id_mutation": "2024-451866",
+      "code_insee": "37254",
+      "date": "2024-02-15",
+      "valeur": 20000.0,
+      "surface_m2": 5185.0,
+      "prix_m2": 3.857,
+      "typologie": "etang",
+      "nature": "eaux,prÃ©s",
+      "section": "YE",
+      "id_parcelle": "37254000YE0056",
+      "lat": 47.203314,
+      "lon": 0.833003
+     },
+     {
+      "id_mutation": "2021-647417",
+      "code_insee": "37254",
+      "date": "2021-06-30",
+      "valeur": 1462.0,
+      "surface_m2": 731.0,
+      "prix_m2": 2.0,
+      "typologie": "loisir",
+      "nature": "terrains d'agrÃ©ment",
+      "section": "XH",
+      "id_parcelle": "37254000XH0052",
+      "lat": 47.201055,
+      "lon": 0.786918
+     }
+    ]
+   },
+   "erreurs_enrichissement": [],
+   "note": "",
+   "suivi": "",
+   "favori": false,
+   "adresse_saisie": "",
+   "contact": {
+    "type": "notaire",
+    "nom": "Alexandre DOBRE",
+    "agence": "Office notarial (CRPCEN 37034)",
+    "telephone": "02 47 43 40 96",
+    "email": "negociation.37034@ant.notaires.fr",
+    "adresse": "58 Bis rue Nationale, 37320 Cormery",
+    "site": null
+   },
+   "honoraires": {
+    "pct": 8.0,
+    "montant": 600.0,
+    "net": 7500.0,
+    "charge": "acquereur"
+   }
+  },
+  {
    "id": "bienici:safti-1-1711909",
    "source": "bienici",
    "url": "https://www.bienici.com/annonce/vente/safti-1-1711909",
@@ -1428,7 +1985,7 @@
    "photo_url": "https://file.bienici.com/photo/safti-1-1711909_cdn.safti.fr_bien-photo_71_11_1711909_d50a978bb1c89b948a71620fbe834cb86e6f3560_rg-2.jpg",
    "date_publication": "2026-09-12",
    "premiere_vue": "2026-10-14T08:53:39+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 15000.0,
    "historique_prix": [
     {
@@ -1597,7 +2154,7 @@
    "photo_url": "https://file.bienici.com/photo/guy-hoquet-18-GT0130-6749_d2m2j20yzublln.cloudfront.net_202_347839_6c10daaa-109a-583f-b4f7-74879c8b16e3.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:41+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 15000.0,
    "historique_prix": [
     {
@@ -1900,7 +2457,7 @@
    "photo_url": "https://file.bienici.com/photo/iad-france-2096704_images.playiad.com_property_broadcast_2026_08_26_01a03d6dd365cc3972d97214303d44e1.jpg",
    "date_publication": "2026-11-04",
    "premiere_vue": "2026-11-05T04:54:40+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:08+00:00",
    "prix_initial": 14000.0,
    "historique_prix": [
     {
@@ -2024,7 +2581,7 @@
    "photo_url": "https://file.bienici.com/photo/netty-company35657aol-land-76_img.netty.immo_productw_company35657aol_2_VT076_1794493267_VT076_3_original.jpg",
    "date_publication": "2026-11-13",
    "premiere_vue": "2026-11-14T05:00:14+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 13900.0,
    "historique_prix": [
     {
@@ -2157,7 +2714,7 @@
    "source": "bienici",
    "url": "https://www.bienici.com/annonce/vente/apimo-87512572",
    "titre": "SAINT-URBAIN – SAPINIÈRE D'ENVIRON 5 000 M² – TERRAIN BOISÉ NON CONSTRUCTIBLE",
-   "description": "UNE BELLE OPPORTUNITÉ POUR LES AMOUREUX DE LA NATURE ET DU PATRIMOINE FONCIER !\n\nSituée sur la commune de Saint-Urbain (85230), en Vendée**, découvrez cette sapinière d'environ 5 000 m², offrant un environnement naturel et un potentiel de valorisation forestière à étudier.\n\nCette parcelle boisée se compose de conifères d'environ 15 à 20 mètres de hauteur, plantés en rangées régulières, formant un ensemble forestier structuré.\n\nLES ATOUTS DE CETTE PARCELLE\n\n✓ Superficie d'environ 5 000 m²  \n✓ Sapinière composée de conifères de belle hauteur  \n✓ Arbres implantés en rangées régulières  \n✓ Environnement naturel et boisé  \n✓ Possibilité d'étudier une valorisation du bois, sous réserve des réglementations applicables  \n\nUN PATRIMOINE FONCIER À VALORISER\n\nCette parcelle peut intéresser les acquéreurs souhaitant investir dans un terrain boisé, constituer un patrimoine foncier ou envisager une gestion forestière à long terme.\n\nTerrain non constructible. Toute exploitation ou intervention forestière reste soumise aux règles applicables à la parcelle.\n\nRENSEIGNEMENTS ET VISITES\n\nPour obtenir davantage d'informations ou organiser une visite, contactez-moi :\n\nMARGARITA PONTES \nConseillère indépendante en immobilier  \nYOULIVE IMMOBILIER\n\n <span class=\"importDescriptionDecorator\" data-type=\"phone\">06 36 39 69 31</span>  \n✉️ <span class=\"importDescriptionDecorator\" data-type=\"email\">margarita.pontes@youlive-immobilier.fr</span>\n\n*Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.*",
+   "description": "À Saint-Urbain, en Vendée, découvrez cette sapinière non constructible de 5 020 m², avec une vue dégagée sur la verdure.\n\nLa parcelle se compose de conifères d’environ 15 à 20 mètres de hauteur, plantés en rangées régulières. Ce terrain boisé peut intéresser les acquéreurs souhaitant constituer un patrimoine foncier ou envisager une gestion forestière à long terme.\n\nUne valorisation du bois peut être étudiée, sous réserve des réglementations applicables à la parcelle. Le terrain est non viabilisé.\n\nPrix : 9 000 €, honoraires à la charge du vendeur.\n\nPour tout renseignement ou pour organiser une visite, contactez Margarita Pontes, conseillère indépendante en immobilier chez Youlive Immobilier : <span class=\"importDescriptionDecorator\" data-type=\"phone\">06 36 39 69 31</span> ou <span class=\"importDescriptionDecorator\" data-type=\"email\">margarita.pontes@youlive-immobilier.fr.</span>\n\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur georisques.gouv.fr.",
    "prix": 9000.0,
    "surface_m2": 5020.0,
    "prix_m2": 1.79,
@@ -2171,10 +2728,10 @@
    "ref_cadastrale": "852730000C0163",
    "typologie": "bois",
    "mode_vente": "gre_a_gre",
-   "photo_url": "https://file.bienici.com/photo/apimo-87512572_media.apimo.pro_cache_0cfa067b7a4ed7afc8763ac9a3816719_aaa6af6d84_1448-original.jpg",
+   "photo_url": "https://file.bienici.com/photo/apimo-87512572_media.apimo.pro_cache_5b956add07170d5be3118c97db7fdd7b_106febc7c3_1846-original.jpg",
    "date_publication": "2026-10-22",
    "premiere_vue": "2026-10-23T03:54:11+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 9000.0,
    "historique_prix": [
     {
@@ -2299,7 +2856,14 @@
     "site": null,
     "frais_charge": null
    },
-   "honoraires": null
+   "honoraires": {
+    "pct": null,
+    "montant": null,
+    "net": null,
+    "charge": "vendeur",
+    "bareme": null,
+    "site_bareme": null
+   }
   },
   {
    "id": "bienici:safti-1-1708764",
@@ -2323,7 +2887,7 @@
    "photo_url": "https://file.bienici.com/photo/safti-1-1708764_cdn.safti.fr_bien-photo_71_08_1708764_e588bb6bb7c7590acd4dc75e1a3558453b4e36f4_g.jpg",
    "date_publication": "2026-10-05",
    "premiere_vue": "2026-10-14T08:53:39+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 13500.0,
    "historique_prix": [
     {
@@ -2473,7 +3037,7 @@
    "photo_url": "https://file.bienici.com/photo/century-21-202_3580_1585_images.century21.fr_202_3580_c21_202_3580_1585_1_4C9F96F1-3F77-4476-BBD2-07C22208D147.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:43+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 8000.0,
    "historique_prix": [
     {
@@ -2722,7 +3286,7 @@
    "photo_url": "https://file.bienici.com/photo/citya-1-134-TTER103291_dqcwxbr1h80rn.cloudfront.net_200_185108_31aee561-ace2-53bd-9877-961f060ccfb7.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:53+00:00",
-   "derniere_vue": "2026-12-01T04:53:25+00:00",
+   "derniere_vue": "2026-12-02T04:54:08+00:00",
    "prix_initial": 12500.0,
    "historique_prix": [
     {
@@ -2956,6 +3520,117 @@
    }
   },
   {
+   "id": "bienici:entities-1043027-3972782",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/entities-1043027-3972782",
+   "titre": "Terrain &agrave; b&acirc;tir &agrave; La Pellerine (49490)",
+   "description": "TERRAIN À CONSTRUIRE DE 976 M² À LA PELLERINE, AVEC VUE SUR BOIS, PROCHE DE SAUMUR.<br>Parcelle constructible de 976 m² exposée sud-ouest dans un emplacement privilégié à La Pellerine. Profitez de cette opportunité pour bâtir une maison personnalisée et aménager votre extérieur selon vos envies, au coeur d'un cadre naturel avec une vue sur les bois.<br>Le terrain est pourvu d'un puit .<br>Il s'agit d'un terrain offrant un cadre paisible et agréable où réaliser votre projet immobilier.<br>Ce terrain bénéficie d'un environnement calme avec une vue dégagée sur un bois, idéal pour ceux qui recherchent un cadre naturel.<br>ENVIRONNEMENT<br>Situé à La Pellerine, ce terrain se trouve dans une petite commune de 137 habitants, à seulement 27 km de Saumur. Vous trouverez autour des commerces variés, plusieurs écoles primaires publiques et privées, ainsi qu'un collège pour répondre aux besoins éducatifs. À proximité, de nombreux équipements culturels et sportifs sont accessibles, incluant des bibliothèques, des tennis et un bassin de natation.<br>NOUS CONTACTER<br>Ce terrain est en vente au prix de 14 000 euros. Le vendeur est un partenaire de Maisons Bernard Jambert.<br>Pour plus d'informations, n'hésitez pas à prendre contact avec Carole PORCHER chez Maisons Bernard Jambert Angers, constructeur de maisons à votre disposition pour vous accompagner dans votre projet.\nTerrain proposé par un partenaire foncier selon disponibilités et autorisation de publicité et sélectionné par le constructeur en vue de construire une maison neuve avec un contrat de construction de maison individuelle, dans le cadre de la loi du 10/12/1990. Assurances et garanties du constructeur (RC professionnelle, décennale, dommage ouvrage, garantie de remboursement de l'acompte,  livraison à prix et délai convenu) : <span class=\"importDescriptionDecorator\" data-url=\"https://www.maisons-bernard-jambert.com/informations-legales/\" data-type=\"unhandledUrl\">https://www.maisons-bernard-jambert.com/informations-legales/</span>.",
+   "prix": 14000.0,
+   "surface_m2": 976.0,
+   "prix_m2": 14.34,
+   "departement": "49",
+   "commune": "La Pellerine",
+   "code_insee": "49237",
+   "code_postal": "49490",
+   "lat": 47.4617025,
+   "lon": 0.1220142,
+   "precision_geo": "adresse",
+   "ref_cadastrale": null,
+   "typologie": "constructible",
+   "mode_vente": "gre_a_gre",
+   "photo_url": "https://file.bienici.com/photo/entities-1043027-3972782_docs.entities.fr__MaisonsFranceConfort_14229111_terrain-annonce-cp2729209.jpeg",
+   "date_publication": "2026-12-01",
+   "premiere_vue": "2026-12-02T04:54:08+00:00",
+   "derniere_vue": "2026-12-02T04:54:08+00:00",
+   "prix_initial": 14000.0,
+   "historique_prix": [
+    {
+     "date": "2026-12-02",
+     "prix": 14000.0
+    }
+   ],
+   "score": 55.9,
+   "s_decote": 30.0,
+   "s_mutation": 8.8,
+   "s_acces": 15.0,
+   "s_rarete": 2.1,
+   "confiance": "moyenne",
+   "explications": [
+    "Décote : 14.34 €/m² contre une médiane DVF de 72.19 €/m² (département, 51 ventes) soit 20 % du marché.",
+    "Mutation : commune au RNU (pas de PLU) — constructibilité limitée aux parties urbanisées.",
+    "Accès : voie publique (route à 1 chaussée) à 7 m.",
+    "Contraintes : Natura 2000.",
+    "Rareté : Tours à 43 km."
+   ],
+   "alertes": [],
+   "urbanisme": {
+    "parcelle_idu": "492370000A0452",
+    "section": "0A",
+    "contenance_m2": 808.0,
+    "zone_plu": null,
+    "type_zone": "RNU",
+    "doc_urbanisme": "RNU",
+    "dist_zone_u_m": null,
+    "dist_zone_au_m": null,
+    "oap_proche_m": null,
+    "prescriptions": [],
+    "servitudes": [
+     "Abords de monument historique"
+    ]
+   },
+   "environnement": {
+    "natura2000": 1,
+    "znieff": 0,
+    "ppr_inondation": [],
+    "azi": [
+     "Atlas du Lathan"
+    ],
+    "risques_commune": [
+     "Inondation",
+     "Par une crue à débordement lent de cours d'eau",
+     "Mouvement de terrain",
+     "Affaissements et effondrements d'origine anthropique (anciennes carrières souterraines, hors mines)",
+     "Tassements différentiels",
+     "Séisme",
+     "Feu de forêt",
+     "Phénomène lié à l'atmosphère",
+     "Tempête et grains (vent)",
+     "Foudre",
+     "Grêle",
+     "Rupture de barrage"
+    ],
+    "dist_littoral_km": null,
+    "agglo_proche": "Tours",
+    "dist_agglo_km": 43.0,
+    "dist_route_m": 7.0,
+    "nature_route": "Route à 1 chaussée"
+   },
+   "dvf": {
+    "niveau": "departement",
+    "n": 51,
+    "p25_m2": 40.0,
+    "mediane_m2": 72.19,
+    "p75_m2": 96.29,
+    "ventes": []
+   },
+   "erreurs_enrichissement": [],
+   "note": "",
+   "suivi": "",
+   "favori": false,
+   "adresse_saisie": "",
+   "contact": {
+    "type": "pro",
+    "nom": null,
+    "agence": "MAISONS BERNARD JAMBERT",
+    "telephone": "02 41 77 17 17",
+    "email": null,
+    "adresse": "49100 Angers",
+    "site": null,
+    "frais_charge": null
+   },
+   "honoraires": null
+  },
+  {
    "id": "notaires:1897261",
    "source": "notaires",
    "url": "https://www.immobilier.notaires.fr/fr/annonce-immo/vente/terrain/breuil-barret-85/1897261",
@@ -2977,7 +3652,7 @@
    "photo_url": "https://media.immobilier.notaires.fr/inotr/media/29/85093/1897261/a9b25b68_VGA.jpg",
    "date_publication": "2026-01-29",
    "premiere_vue": "2026-10-14T08:53:34+00:00",
-   "derniere_vue": "2026-12-01T04:53:22+00:00",
+   "derniere_vue": "2026-12-02T04:54:06+00:00",
    "prix_initial": 7500.0,
    "historique_prix": [
     {
@@ -3140,7 +3815,7 @@
    "photo_url": "https://file.bienici.com/photo/iad-france-2120818_images.playiad.com_property_broadcast_2026_09_18_01a0b358bbecfa206347be38a860b98a.jpg",
    "date_publication": "2026-11-04",
    "premiere_vue": "2026-11-05T04:54:39+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 7000.0,
    "historique_prix": [
     {
@@ -3346,7 +4021,7 @@
    "photo_url": "https://file.bienici.com/photo/immo-facile-57170933_media.immo-facile.com_office20_ablimm832052022_catalog_images_pr_p_5_7_1_7_0_9_3_3_57170933a.jpg_DATEMAJ_21_03_2025-06_20_31",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:47+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 3500.0,
    "historique_prix": [
     {
@@ -3605,7 +4280,7 @@
    "photo_url": "https://file.bienici.com/photo/ag440414-542383610_photos.ubiflow.net_440414_542383610_photos_1.jpg_INSOON_EB_5512801818_20260725182318",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:49+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:08+00:00",
    "prix_initial": 14000.0,
    "historique_prix": [
     {
@@ -3705,257 +4380,6 @@
    }
   },
   {
-   "id": "bienici:hektor-agencesancelin-2961",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/hektor-agencesancelin-2961",
-   "titre": "Parcelle de Forêt de 16 376 m2",
-   "description": "Agence Ancelin Missillac vous propose, en Exclusivité, à MISSILLAC : Situé à 5 min de Missillac et 10 min de Pontchâteau, une parcelle de Forêt de 16 371 m2, avec une pettite Mare.<br> David Guarinos - Agent Commercial RCS : 515 136893 000 36.<br>Cette annonce vous est proposée par M. David GUARINOS -  - NoRSAC: R.C.S. St Nazaire no 515 136 893, Enregistré à  de St Nazaire<br>",
-   "prix": 8000.0,
-   "surface_m2": 16376.0,
-   "prix_m2": 0.49,
-   "departement": "44",
-   "commune": "Missillac",
-   "code_insee": "44098",
-   "code_postal": "44780",
-   "lat": 47.48405657766908,
-   "lon": -2.229016016556834,
-   "precision_geo": "approx",
-   "ref_cadastrale": null,
-   "typologie": "etang",
-   "mode_vente": "gre_a_gre",
-   "photo_url": "https://file.bienici.com/photo/hektor-agencesancelin-2961_dreffeacimmo.staticlbi.com_original_images_biens_1_dc692bb6da53bed2b981a3c08a0f546e_photo_58308e18e5adafb7089039081449fe29.jpg",
-   "date_publication": "2026-11-30",
-   "premiere_vue": "2026-12-01T04:53:24+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
-   "prix_initial": 8000.0,
-   "historique_prix": [
-    {
-     "date": "2026-12-01",
-     "prix": 8000.0
-    }
-   ],
-   "score": 50.7,
-   "s_decote": 30.0,
-   "s_mutation": 0.0,
-   "s_acces": 12.0,
-   "s_rarete": 8.7,
-   "confiance": "moyenne",
-   "explications": [
-    "Décote : 0.49 €/m² contre une médiane DVF de 73.28 €/m² (commune, 11 ventes) soit 1 % du marché.",
-    "Mutation : aucune zone U/AU à moins de 1500 m.",
-    "Accès : voie publique (route empierrée) à 60 m.",
-    "Rareté : littoral à 20 km.",
-    "Rareté : Saint-Nazaire à 23 km."
-   ],
-   "alertes": [],
-   "urbanisme": {
-    "parcelle_idu": "44098000ZE0174",
-    "section": "ZE",
-    "contenance_m2": 6936.0,
-    "zone_plu": "Aa",
-    "type_zone": "A",
-    "doc_urbanisme": "PLU",
-    "dist_zone_u_m": null,
-    "dist_zone_au_m": null,
-    "oap_proche_m": null,
-    "prescriptions": [],
-    "servitudes": []
-   },
-   "environnement": {
-    "natura2000": 0,
-    "znieff": 0,
-    "ppr_inondation": [],
-    "azi": [],
-    "risques_commune": [
-     "Inondation",
-     "Par une crue à débordement lent de cours d'eau",
-     "Par ruissellement et coulée de boue",
-     "Mouvement de terrain",
-     "Tassements différentiels",
-     "Séisme",
-     "Phénomène lié à l'atmosphère",
-     "Tempête et grains (vent)",
-     "Foudre",
-     "Grêle",
-     "Neige et pluies verglaçantes",
-     "Radon",
-     "Rupture de barrage",
-     "Transport de marchandises dangereuses",
-     "Engins de guerre"
-    ],
-    "dist_littoral_km": 19.8,
-    "agglo_proche": "Saint-Nazaire",
-    "dist_agglo_km": 23.4,
-    "dist_route_m": 60.0,
-    "nature_route": "Route empierrée"
-   },
-   "dvf": {
-    "niveau": "commune",
-    "n": 11,
-    "p25_m2": 68.1,
-    "mediane_m2": 73.28,
-    "p75_m2": 78.82,
-    "ventes": [
-     {
-      "id_mutation": "2025-583762",
-      "code_insee": "44098",
-      "date": "2025-01-23",
-      "valeur": 30000.0,
-      "surface_m2": 226.0,
-      "prix_m2": 132.743,
-      "typologie": "loisir",
-      "nature": "terrains d'agrÃ©ment",
-      "section": "YM",
-      "id_parcelle": "44098000YM0274",
-      "lat": 47.481713,
-      "lon": -2.151281
-     },
-     {
-      "id_mutation": "2023-624040",
-      "code_insee": "44098",
-      "date": "2023-11-14",
-      "valeur": 98000.0,
-      "surface_m2": 1375.0,
-      "prix_m2": 71.273,
-      "typologie": "loisir",
-      "nature": "jardins",
-      "section": "YC",
-      "id_parcelle": "44098000YC0194",
-      "lat": 47.473816,
-      "lon": -2.166053
-     },
-     {
-      "id_mutation": "2023-622486",
-      "code_insee": "44098",
-      "date": "2023-09-21",
-      "valeur": 110000.0,
-      "surface_m2": 1501.0,
-      "prix_m2": 73.284,
-      "typologie": "loisir",
-      "nature": "jardins",
-      "section": "ZR",
-      "id_parcelle": "44098000ZR0420",
-      "lat": 47.457821,
-      "lon": -2.203169
-     },
-     {
-      "id_mutation": "2023-622376",
-      "code_insee": "44098",
-      "date": "2023-09-19",
-      "valeur": 80000.0,
-      "surface_m2": 1173.0,
-      "prix_m2": 68.201,
-      "typologie": "loisir",
-      "nature": "terrains d'agrÃ©ment",
-      "section": "YK",
-      "id_parcelle": "44098000YK0158",
-      "lat": 47.48666,
-      "lon": -2.153657
-     },
-     {
-      "id_mutation": "2023-619077",
-      "code_insee": "44098",
-      "date": "2023-05-31",
-      "valeur": 518028.0,
-      "surface_m2": 5360.0,
-      "prix_m2": 96.647,
-      "typologie": "loisir",
-      "nature": "jardins",
-      "section": "ZI",
-      "id_parcelle": "44098000ZI0057",
-      "lat": 47.474578,
-      "lon": -2.218675
-     },
-     {
-      "id_mutation": "2023-617753",
-      "code_insee": "44098",
-      "date": "2023-04-21",
-      "valeur": 65000.0,
-      "surface_m2": 784.0,
-      "prix_m2": 82.908,
-      "typologie": "loisir",
-      "nature": "terrains d'agrÃ©ment",
-      "section": "YA",
-      "id_parcelle": "44098000YA0440",
-      "lat": 47.466519,
-      "lon": -2.17744
-     },
-     {
-      "id_mutation": "2022-764137",
-      "code_insee": "44098",
-      "date": "2022-06-20",
-      "valeur": 75820.0,
-      "surface_m2": 1115.0,
-      "prix_m2": 68.0,
-      "typologie": "loisir",
-      "nature": "terrains d'agrÃ©ment",
-      "section": "YM",
-      "id_parcelle": "44098000YM0266",
-      "lat": null,
-      "lon": null
-     },
-     {
-      "id_mutation": "2021-788149",
-      "code_insee": "44098",
-      "date": "2021-12-22",
-      "valeur": 50000.0,
-      "surface_m2": 669.0,
-      "prix_m2": 74.738,
-      "typologie": "loisir",
-      "nature": "jardins",
-      "section": "YH",
-      "id_parcelle": "44098000YH0296",
-      "lat": 47.482968,
-      "lon": -2.157864
-     },
-     {
-      "id_mutation": "2021-786842",
-      "code_insee": "44098",
-      "date": "2021-12-03",
-      "valeur": 25000.0,
-      "surface_m2": 340.0,
-      "prix_m2": 73.529,
-      "typologie": "loisir",
-      "nature": "jardins,terrains a bÃ¢tir",
-      "section": "YH",
-      "id_parcelle": "44098000YH0047",
-      "lat": 47.484734,
-      "lon": -2.159042
-     },
-     {
-      "id_mutation": "2021-784684",
-      "code_insee": "44098",
-      "date": "2021-10-07",
-      "valeur": 60000.0,
-      "surface_m2": 896.0,
-      "prix_m2": 66.964,
-      "typologie": "loisir",
-      "nature": "jardins",
-      "section": "YM",
-      "id_parcelle": "44098000YM0163",
-      "lat": 47.482052,
-      "lon": -2.14718
-     }
-    ]
-   },
-   "erreurs_enrichissement": [],
-   "note": "",
-   "suivi": "",
-   "favori": false,
-   "adresse_saisie": "",
-   "contact": {
-    "type": "pro",
-    "nom": null,
-    "agence": "Agences Ancelin - GUARINOS David",
-    "telephone": "06 25 46 21 87",
-    "email": null,
-    "adresse": "44530 Drefféac",
-    "site": "https://www.agencesancelin.fr/i/redac/honoraires?honofor=1",
-    "frais_charge": "purchaser"
-   },
-   "honoraires": null
-  },
-  {
    "id": "bienici:immo-facile-57516602",
    "source": "bienici",
    "url": "https://www.bienici.com/annonce/vente/immo-facile-57516602",
@@ -3977,7 +4401,7 @@
    "photo_url": "https://file.bienici.com/photo/immo-facile-57516602_media.immo-facile.com_office20_ablimm832052022_catalog_images_pr_p_5_7_5_1_6_6_0_2_57516602a.jpg_DATEMAJ_21_03_2025-06_23_38",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:47+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 4950.0,
    "historique_prix": [
     {
@@ -4239,7 +4663,7 @@
    "photo_url": "https://file.bienici.com/photo/iad-france-2060795_images.playiad.com_property_broadcast_2026_07_03_019f28c1281c30f492e08b0ace8c520d.jpg",
    "date_publication": "2026-11-04",
    "premiere_vue": "2026-11-05T04:54:39+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 13000.0,
    "historique_prix": [
     {
@@ -4451,7 +4875,7 @@
    "photo_url": "https://file.bienici.com/photo/guy-hoquet-18-GT0130-6687_d2m2j20yzublln.cloudfront.net_202_347515_5cd9cf14-2762-5f4e-86ab-ac056d54fc47.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:41+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 9500.0,
    "historique_prix": [
     {
@@ -4554,7 +4978,7 @@
    "photo_url": null,
    "date_publication": "2026-10-06",
    "premiere_vue": "2026-10-14T08:53:34+00:00",
-   "derniere_vue": "2026-12-01T04:53:22+00:00",
+   "derniere_vue": "2026-12-02T04:54:06+00:00",
    "prix_initial": 1060.0,
    "historique_prix": [
     {
@@ -4820,7 +5244,7 @@
    "photo_url": "https://file.bienici.com/photo/immo-facile-61358258_media.immo-facile.com_office20_ablimm832052022_catalog_images_pr_p_6_1_3_5_8_2_5_8_61358258a.jpg_DATEMAJ_17_08_2026-22_57_24",
    "date_publication": "2026-08-18",
    "premiere_vue": "2026-10-14T08:53:46+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 3000.0,
    "historique_prix": [
     {
@@ -5048,7 +5472,7 @@
    "photo_url": "https://file.bienici.com/photo/safti-1-1694794_cdn.safti.fr_bien-photo_61_94_1694794_8bcbfc59a348173e2d74894d897faf2501257820_rg-9.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:52+00:00",
-   "derniere_vue": "2026-12-01T04:53:25+00:00",
+   "derniere_vue": "2026-12-02T04:54:08+00:00",
    "prix_initial": 9900.0,
    "historique_prix": [
     {
@@ -5171,7 +5595,7 @@
    "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/47/ae/L29mZmljZTcvYWdlbmNlXzI0MDUwNzA5NTQvY2F0YWxvZy9pbWFnZXMvcHJfd2ViLzEvNC8yLzMvOS83LzkvNC8xNDIzOTc5NGEuanBnP0RBVEVNQUo9MTAvMDEvMjAyNi0xMToyODowNCYyMDI2MTEzMDA4MTc1NA_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-10-14T08:54:02+00:00",
-   "derniere_vue": "2026-12-01T04:53:35+00:00",
+   "derniere_vue": "2026-12-02T04:54:28+00:00",
    "prix_initial": 8900.0,
    "historique_prix": [
     {
@@ -5424,7 +5848,7 @@
    "photo_url": "https://file.bienici.com/photo/netty-company54266xoj-land-140_img.netty.immo_productcw_company54266xoj_2_VT140_1751979995_VT140_1_original.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:55+00:00",
-   "derniere_vue": "2026-12-01T04:53:25+00:00",
+   "derniere_vue": "2026-12-02T04:54:08+00:00",
    "prix_initial": 7000.0,
    "historique_prix": [
     {
@@ -5563,7 +5987,7 @@
    "photo_url": "https://file.bienici.com/photo/century-21-202_3601_1827_images.century21.fr_202_3601_c21_202_3601_1827_1_4F0A1AFF-94B9-4222-BCD1-1CD7461DA735.jpg",
    "date_publication": "2026-11-06",
    "premiere_vue": "2026-11-06T04:54:04+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 9000.0,
    "historique_prix": [
     {
@@ -5991,7 +6415,7 @@
    "photo_url": "https://file.bienici.com/photo/hektor-ligeria37-2400_ligeria.staticlbi.com_original_images_biens_1_38956c855f5bbd4ed03a8fab62da2d4f_photo_361a47a2871a1907107e6adc95da6999.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:55+00:00",
-   "derniere_vue": "2026-12-01T04:53:25+00:00",
+   "derniere_vue": "2026-12-02T04:54:08+00:00",
    "prix_initial": 5000.0,
    "historique_prix": [
     {
@@ -6063,6 +6487,254 @@
    "honoraires": null
   },
   {
+   "id": "paruvendu:1298113811A1KIVHTE000",
+   "source": "paruvendu",
+   "url": "https://www.paruvendu.fr/immobilier/vente/terrain/1298113811A1KIVHTE000",
+   "titre": "Annonce vente terrain terrain de 8100m2 à Montaigu vendee (85600) - ParuVendu.fr ref 992792842177",
+   "description": "Découvrez cette annonce terrain à vendre de 8100m2 au prix de 9 500€ à Montaigu vendee (Vendée) proposée par l'agence immobilière L'ADRESSE MONTAIGU sur ParuVendu.fr ref 992792842177",
+   "prix": 9500.0,
+   "surface_m2": 8100.0,
+   "prix_m2": 1.17,
+   "departement": "85",
+   "commune": "Montaigu vendee",
+   "code_insee": "85146",
+   "code_postal": "85600",
+   "lat": 46.97188302863497,
+   "lon": -1.3018847320737235,
+   "precision_geo": "commune",
+   "ref_cadastrale": null,
+   "typologie": "autre",
+   "mode_vente": "gre_a_gre",
+   "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/cc/a2/L29mZmljZTcvbGFkcmVzc2VfdmVydG91L2NhdGFsb2cvaW1hZ2VzL3ByX3AvMS80LzYvMS81LzYvMy84LzE0NjE1NjM4YS5qcGc_REFURU1BSj0zMC8xMS8yMDI2LTE2OjUxOjQ4JjIwMjYxMjAxMDgzODQ3_rct?func=crop&w=1000&gravity=auto",
+   "date_publication": null,
+   "premiere_vue": "2026-12-02T04:54:22+00:00",
+   "derniere_vue": "2026-12-02T04:54:22+00:00",
+   "prix_initial": 9500.0,
+   "historique_prix": [
+    {
+     "date": "2026-12-02",
+     "prix": 9500.0
+    }
+   ],
+   "score": 41.5,
+   "s_decote": 0.0,
+   "s_mutation": 10.5,
+   "s_acces": 16.0,
+   "s_rarete": 15.0,
+   "confiance": "faible",
+   "explications": [
+    "Décote : 1.17 €/m² contre une médiane DVF de 0.21 €/m² (commune, 125 ventes) soit 558 % du marché.",
+    "Mutation : position connue à la commune seulement, facteur neutre (localiser la parcelle pour affiner).",
+    "Accès : distance à la voie inconnue.",
+    "Usage : réseaux probablement à proximité (zone urbanisée ≤ 100 m ou annonce).",
+    "Rareté : Montaigu à 1 km."
+   ],
+   "alertes": [],
+   "urbanisme": {
+    "parcelle_idu": null,
+    "section": null,
+    "contenance_m2": null,
+    "zone_plu": null,
+    "type_zone": null,
+    "doc_urbanisme": null,
+    "dist_zone_u_m": 0.0,
+    "dist_zone_au_m": 925.0,
+    "oap_proche_m": 115,
+    "prescriptions": [],
+    "servitudes": []
+   },
+   "environnement": {
+    "natura2000": null,
+    "znieff": null,
+    "ppr_inondation": [],
+    "azi": [
+     "AZI Maine"
+    ],
+    "risques_commune": [
+     "Inondation",
+     "Par une crue à débordement lent de cours d'eau",
+     "Mouvement de terrain",
+     "Tassements différentiels",
+     "Séisme",
+     "Phénomène lié à l'atmosphère",
+     "Neige et pluies verglaçantes",
+     "Radon",
+     "Rupture de barrage",
+     "Transport de marchandises dangereuses"
+    ],
+    "dist_littoral_km": 53.4,
+    "agglo_proche": "Montaigu",
+    "dist_agglo_km": 0.6,
+    "dist_route_m": null,
+    "nature_route": null
+   },
+   "dvf": {
+    "niveau": "commune",
+    "n": 125,
+    "p25_m2": 0.19,
+    "mediane_m2": 0.21,
+    "p75_m2": 1.51,
+    "ventes": [
+     {
+      "id_mutation": "2025-1122025",
+      "code_insee": "85146",
+      "date": "2025-12-29",
+      "valeur": 2660.0,
+      "surface_m2": 12370.0,
+      "prix_m2": 0.215,
+      "typologie": "agricole",
+      "nature": "prÃ©s",
+      "section": "ZM",
+      "id_parcelle": "85146217ZM0139",
+      "lat": 46.92658,
+      "lon": -1.280519
+     },
+     {
+      "id_mutation": "2025-1122029",
+      "code_insee": "85146",
+      "date": "2025-12-29",
+      "valeur": 8436.38,
+      "surface_m2": 15190.0,
+      "prix_m2": 0.555,
+      "typologie": "agricole",
+      "nature": "prÃ©s",
+      "section": "ZM",
+      "id_parcelle": "85146217ZM0147",
+      "lat": 46.925175,
+      "lon": -1.282828
+     },
+     {
+      "id_mutation": "2025-1121945",
+      "code_insee": "85146",
+      "date": "2025-12-18",
+      "valeur": 691.0,
+      "surface_m2": 3220.0,
+      "prix_m2": 0.215,
+      "typologie": "agricole",
+      "nature": "prÃ©s",
+      "section": "ZA",
+      "id_parcelle": "85146217ZA0216",
+      "lat": 46.943339,
+      "lon": -1.27309
+     },
+     {
+      "id_mutation": "2025-1121947",
+      "code_insee": "85146",
+      "date": "2025-12-18",
+      "valeur": 3707.0,
+      "surface_m2": 17296.0,
+      "prix_m2": 0.214,
+      "typologie": "agricole",
+      "nature": "prÃ©s",
+      "section": "ZA",
+      "id_parcelle": "85146217ZA0463",
+      "lat": null,
+      "lon": null
+     },
+     {
+      "id_mutation": "2025-1121217",
+      "code_insee": "85146",
+      "date": "2025-12-03",
+      "valeur": 3290.0,
+      "surface_m2": 16459.0,
+      "prix_m2": 0.2,
+      "typologie": "agricole",
+      "nature": "terres",
+      "section": "ZA",
+      "id_parcelle": "85146107ZA0025",
+      "lat": 46.988959,
+      "lon": -1.262754
+     },
+     {
+      "id_mutation": "2025-1120443",
+      "code_insee": "85146",
+      "date": "2025-12-02",
+      "valeur": 12118.2,
+      "surface_m2": 13810.0,
+      "prix_m2": 0.877,
+      "typologie": "agricole",
+      "nature": "terres",
+      "section": "ZK",
+      "id_parcelle": "85146217ZK0151",
+      "lat": 46.913014,
+      "lon": -1.278058
+     },
+     {
+      "id_mutation": "2025-1119524",
+      "code_insee": "85146",
+      "date": "2025-10-30",
+      "valeur": 25000.0,
+      "surface_m2": 12020.0,
+      "prix_m2": 2.08,
+      "typologie": "agricole",
+      "nature": "terres",
+      "section": "0G",
+      "id_parcelle": "851462240G0036",
+      "lat": 47.004549,
+      "lon": -1.279572
+     },
+     {
+      "id_mutation": "2025-1118240",
+      "code_insee": "85146",
+      "date": "2025-10-17",
+      "valeur": 5000.0,
+      "surface_m2": 6908.0,
+      "prix_m2": 0.724,
+      "typologie": "agricole",
+      "nature": "prÃ©s",
+      "section": "BB",
+      "id_parcelle": "85146217BB0003",
+      "lat": 46.96541,
+      "lon": -1.308609
+     },
+     {
+      "id_mutation": "2025-1117804",
+      "code_insee": "85146",
+      "date": "2025-10-09",
+      "valeur": 3326.0,
+      "surface_m2": 16630.0,
+      "prix_m2": 0.2,
+      "typologie": "agricole",
+      "nature": "terres",
+      "section": "ZR",
+      "id_parcelle": "85146217ZR0111",
+      "lat": 46.916547,
+      "lon": -1.287092
+     },
+     {
+      "id_mutation": "2025-1108819",
+      "code_insee": "85146",
+      "date": "2025-05-06",
+      "valeur": 3710.0,
+      "surface_m2": 17039.0,
+      "prix_m2": 0.218,
+      "typologie": "agricole",
+      "nature": "terres",
+      "section": "YL",
+      "id_parcelle": "85146217YL0026",
+      "lat": 46.946393,
+      "lon": -1.305511
+     }
+    ]
+   },
+   "erreurs_enrichissement": [],
+   "note": "",
+   "suivi": "",
+   "favori": false,
+   "adresse_saisie": "",
+   "contact": {
+    "type": "pro",
+    "nom": null,
+    "agence": "L'ADRESSE MONTAIGU",
+    "telephone": null,
+    "email": null,
+    "adresse": null,
+    "site": "http://www.ladresse.com",
+    "remarque": "Téléphone affiché au clic sur l'annonce ParuVendu"
+   },
+   "honoraires": null
+  },
+  {
    "id": "bienici:immo-facile-57170856",
    "source": "bienici",
    "url": "https://www.bienici.com/annonce/vente/immo-facile-57170856",
@@ -6084,7 +6756,7 @@
    "photo_url": "https://file.bienici.com/photo/immo-facile-57170856_media.immo-facile.com_office20_ablimm832052022_catalog_images_pr_p_5_7_1_7_0_8_5_6_57170856a.jpg_DATEMAJ_20_11_2025-13_28_04",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:47+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 5750.0,
    "historique_prix": [
     {
@@ -6281,7 +6953,7 @@
    "source": "bienici",
    "url": "https://www.bienici.com/annonce/vente/apimo-87569900",
    "titre": "BOIS-DE-CÉNÉ – TERRAIN DE MARAIS DE 7 140 M² – NATURE, ANIMAUX ET TRANQUILLITÉ",
-   "description": "AMOUREUX DE LA NATURE, DES ANIMAUX ET DES GRANDS ESPACES, CE TERRAIN EST FAIT POUR VOUS !\n\nAu cœur des marais de Bois-de-Céné, découvrez cette belle prairie de 7 140 m², située dans un environnement calme, naturel et préservé.\n\nBordée d'étiers et accessible par un chemin, cette parcelle offre un cadre privilégié pour les passionnés de nature et de biodiversité.\n\nVous êtes propriétaire de chevaux, de poneys, de moutons ou d'autres animaux de pâturage ? Cette prairie présente un bel intérêt pour leur offrir un espace de pâturage en pleine nature.\n\nUn véritable havre de paix pour admirer la diversité des oiseaux, observer la faune sauvage et profiter de la beauté des paysages du marais au fil des saisons.\n\nUne belle opportunité pour les amoureux des animaux et de la nature, à la recherche d'un espace authentique et préservé.\n\nTerrain non constructible.\n\nPour tout renseignement ou pour organiser une visite, n'hésitez pas à me contacter.",
+   "description": "BOIS-DE-CÉNÉ – PRAIRIE DE MARAIS DE 7 140 M²\n\nVous rêvez d’un espace de nature pour vos animaux ou simplement pour profiter des paysages du marais ? Découvrez cette prairie de 7 140 m², au cœur des marais de Bois-de-Céné, en Vendée.\n\nDans un environnement calme, naturel et préservé, cette parcelle offre une vue dégagée sur la verdure. Bordée d’étiers et accessible par un chemin, elle invite à retrouver le plaisir des grands espaces et à observer la vie du marais au fil des saisons.\n\nUN ESPACE POUR VOS ANIMAUX\n\nVous possédez des chevaux, des poneys, des moutons ou d’autres animaux de pâturage ? Cette prairie présente un bel intérêt pour leur offrir un espace de pâturage en pleine nature. Sa surface de 7 140 m² permet d’envisager votre projet dans un cadre authentique, au contact des paysages du marais.\n\nUN CADRE NATUREL À DÉCOUVRIR\n\nAmoureux de la nature et de la biodiversité, prenez le temps d’admirer la diversité des oiseaux, d’observer la faune sauvage et de profiter de la beauté des lieux. Les étiers qui bordent la parcelle participent au charme de cet environnement typique.\n\nQue vous recherchiez une prairie pour vos animaux ou un espace naturel à découvrir, ce terrain est une opportunité pour les personnes attachées au calme et aux grands espaces.\n\nÀ RETENIR\n\n• Prairie de marais de 7 140 m²\n• Située à Bois-de-Céné, en Vendée\n• Parcelle bordée d’étiers\n• Accès par un chemin\n• Vue dégagée sur la verdure\n• Terrain non constructible\n\nUne parcelle à découvrir sur place pour apprécier son environnement, son accès et la vue sur le marais. Une visite vous permettra de vous faire une idée de cet espace et de son intérêt pour votre projet de pâturage ou votre recherche de nature.\n\nVous souhaitez en savoir plus sur cette parcelle ou organiser une visite ? Contactez-moi : je serai ravie de vous renseigner et de vous accompagner dans votre découverte du terrain.\n\nMargarita Pontes – conseillère immobilier YOULIVE\n<span class=\"importDescriptionDecorator\" data-type=\"phone\">06.36.39.69.31</span>\n<span class=\"importDescriptionDecorator\" data-type=\"email\">margarita.pontes@youlive-immobilier.fr</span>",
    "prix": 7900.0,
    "surface_m2": 7140.0,
    "prix_m2": 1.11,
@@ -6298,7 +6970,7 @@
    "photo_url": "https://file.bienici.com/photo/apimo-87569900_media.apimo.pro_cache_f76838f91877909c6d008fb5a4efcfed_85828b8017_1448-original.jpg",
    "date_publication": "2026-11-08",
    "premiere_vue": "2026-11-09T04:54:42+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 7900.0,
    "historique_prix": [
     {
@@ -6508,7 +7180,7 @@
    "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/30/f6/L2JpZW5zLzMzNjg5NTE1L3g2YTdmNzUzYTQ3NDA4PzIwMjYxMTE1MDY0MjUx_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-10-16T07:34:11+00:00",
-   "derniere_vue": "2026-12-01T04:55:12+00:00",
+   "derniere_vue": "2026-12-02T04:55:52+00:00",
    "prix_initial": 9700.0,
    "historique_prix": [
     {
@@ -6752,10 +7424,10 @@
    "ref_cadastrale": null,
    "typologie": "autre",
    "mode_vente": "gre_a_gre",
-   "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/a4/cf/L29mZmljZTcvbGFkcmVzc2VBYzMtMzQwL2NhdGFsb2cvaW1hZ2VzL3ByX3dlYi8xLzQvMS81LzAvMC84LzIvMTQxNTAwODJhLmpwZz9EQVRFTUFKPTE0LzEwLzIwMjUtMTc6NTY6MzImMjAyNjExMzAwNjA2MzY_rct?func=crop&w=1000&gravity=auto",
+   "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/a5/6e/L29mZmljZTcvbGFkcmVzc2VBYzMtMzQwL2NhdGFsb2cvaW1hZ2VzL3ByX3dlYi8xLzQvMS81LzAvMC84LzIvMTQxNTAwODJhLmpwZz9EQVRFTUFKPTE0LzEwLzIwMjUtMTc6NTY6MzImMjAyNjEyMDEwODA5MjM_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-10-14T08:54:16+00:00",
-   "derniere_vue": "2026-12-01T04:53:38+00:00",
+   "derniere_vue": "2026-12-02T04:54:25+00:00",
    "prix_initial": 9475.0,
    "historique_prix": [
     {
@@ -7007,7 +7679,7 @@
    "photo_url": "https://file.bienici.com/photo/nestenn-1-99939622933_media.immo-facile.com_office15_avis-doue-la-fontaine_catalog_images_pr_p_3_9_6_2_2_9_3_3_39622933a.jpg_DATEMAJ_31_08_2026-16_52_33",
    "date_publication": "2026-08-31",
    "premiere_vue": "2026-10-14T08:53:49+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:08+00:00",
    "prix_initial": 8600.0,
    "historique_prix": [
     {
@@ -7268,7 +7940,7 @@
    "photo_url": "https://file.bienici.com/photo/ag340369-540715148_photos.ubiflow.net_340369_540715148_photos_1.jpg_INSOON_EB_5512801818_20261130125525",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:40+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 8500.0,
    "historique_prix": [
     {
@@ -7462,7 +8134,7 @@
    "photo_url": "https://file.bienici.com/photo/immo-facile-59356553_media.immo-facile.com_office20_ablimm832052022_catalog_images_pr_p_5_9_3_5_6_5_5_3_59356553a.jpg_DATEMAJ_13_10_2025-16_40_51",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:47+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 6500.0,
    "historique_prix": [
     {
@@ -7738,7 +8410,7 @@
    "photo_url": "https://file.bienici.com/photo/iad-france-2090790_images.playiad.com_property_broadcast_2026_08_14_01a001181a9227d59ff89d1097d5e1ff.jpg",
    "date_publication": "2026-11-04",
    "premiere_vue": "2026-11-05T04:54:40+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:08+00:00",
    "prix_initial": 9700.0,
    "historique_prix": [
     {
@@ -7990,7 +8662,7 @@
    "photo_url": "https://file.bienici.com/photo/safti-1-1700741_cdn.safti.fr_bien-photo_71_00_1700741_a063858d1686e099d6c62f6a3609c80ddc104956_rg-2.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-11-11T04:53:35+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 10000.0,
    "historique_prix": [
     {
@@ -8253,7 +8925,7 @@
    "photo_url": "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/d6/59/LzM0MDM2OS81NDA3MTUxNDgvcGhvdG9zLzEuanBnPzIwMjYxMTA5MDUxNTA0_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-10-14T08:54:38+00:00",
-   "derniere_vue": "2026-12-01T04:53:59+00:00",
+   "derniere_vue": "2026-12-02T04:54:46+00:00",
    "prix_initial": 8500.0,
    "historique_prix": [
     {
@@ -8506,7 +9178,7 @@
    "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/d4/10/L2JpZW5zLzM0MjY3MDQ5L3g2YjA3NTU1M2JiNGE5PzIwMjYxMTI2MTExNjQ2_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-11-27T04:55:59+00:00",
-   "derniere_vue": "2026-12-01T04:55:48+00:00",
+   "derniere_vue": "2026-12-02T04:56:28+00:00",
    "prix_initial": 6000.0,
    "historique_prix": [
     {
@@ -8744,7 +9416,7 @@
    "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/69/fd/L21lZGlhLXBhL1dJMTcvNy80L1dJMTc3NDA4ODQ5XzEuanBlZz8yMDI2MDkwOTA5NTIxMg_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-10-16T07:33:26+00:00",
-   "derniere_vue": "2026-12-01T04:54:17+00:00",
+   "derniere_vue": "2026-12-02T04:55:03+00:00",
    "prix_initial": 6500.0,
    "historique_prix": [
     {
@@ -8822,7 +9494,7 @@
    "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/6f/cf/L2JpZW5zLzMzMjQ5MjY5L3g2YjAwMmQwN2VhM2MxPzIwMjYxMTIxMDY1MDI3_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-10-16T07:33:41+00:00",
-   "derniere_vue": "2026-12-01T04:54:30+00:00",
+   "derniere_vue": "2026-12-02T04:55:16+00:00",
    "prix_initial": 5550.0,
    "historique_prix": [
     {
@@ -8914,7 +9586,7 @@
    "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/d8/d3/L21lZGlhLXBhL1dJMTcvOC8wL1dJMTc4MDA1MzQwXzEuanBlZz8yMDI2MTAwMjEwNTIyOA_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-10-16T07:33:47+00:00",
-   "derniere_vue": "2026-12-01T04:54:38+00:00",
+   "derniere_vue": "2026-12-02T04:55:24+00:00",
    "prix_initial": 7000.0,
    "historique_prix": [
     {
@@ -9070,7 +9742,7 @@
    "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/14/70/L21lZGlhLXBhL1dJMTYvOS83L1dJMTY5NzU2MTY5XzEuanBlZz8yMDI2MTExNTEyMDIxNA_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-10-16T07:34:26+00:00",
-   "derniere_vue": "2026-12-01T04:55:08+00:00",
+   "derniere_vue": "2026-12-02T04:55:49+00:00",
    "prix_initial": 2600.0,
    "historique_prix": [
     {
@@ -9148,7 +9820,7 @@
    "photo_url": "https://img.paruvendu.fr/_static_/communfo/img/modules/paruvenducommunfo/pic/pv_fav_90.jpg",
    "date_publication": null,
    "premiere_vue": "2026-10-16T07:34:32+00:00",
-   "derniere_vue": "2026-12-01T04:55:20+00:00",
+   "derniere_vue": "2026-12-02T04:56:00+00:00",
    "prix_initial": 2000.0,
    "historique_prix": [
     {
@@ -9313,7 +9985,7 @@
    "photo_url": "https://file.bienici.com/photo/hektor-coimmobilierlege-10463_coimmobilier.staticlbi.com_original_images_biens_2_badd73821b1aca24cf2738836bb6cbfb_photo_2a160e2b34f543ce71ac24e11949e8d9.jpg",
    "date_publication": "2026-10-08",
    "premiere_vue": "2026-10-14T08:53:39+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 8800.0,
    "historique_prix": [
     {
@@ -9495,7 +10167,7 @@
    "photo_url": "https://file.bienici.com/photo/century-21-202_2754_13558_images.century21.fr_202_2754_c21_202_2754_13558_1_FD483BDA-7DA6-4C06-BCAD-AA3BA302DC41.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:43+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 10000.0,
    "historique_prix": [
     {
@@ -9743,7 +10415,7 @@
    "photo_url": "https://file.bienici.com/photo/square-habitat-immo-facile-43502446_media.immo-facile.com_office17_sh_square_habitat_neuf_defisca_catalog_images_pr_p_4_3_5_0_2_4_4_6_43502446a.jpg_DATEMAJ_30_10_2026-15_26_16",
    "date_publication": "2026-10-30",
    "premiere_vue": "2026-10-31T04:53:58+00:00",
-   "derniere_vue": "2026-12-01T04:53:25+00:00",
+   "derniere_vue": "2026-12-02T04:54:08+00:00",
    "prix_initial": 14900.0,
    "historique_prix": [
     {
@@ -9922,7 +10594,7 @@
    "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/25/f7/L2JpZW5zLzM0MjE2NzQ0L3g2YWZhMWZjZjFhOGQ2PzIwMjYxMTE2MTExNjU2_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-11-17T04:55:03+00:00",
-   "derniere_vue": "2026-12-01T04:54:33+00:00",
+   "derniere_vue": "2026-12-02T04:55:19+00:00",
    "prix_initial": 4900.0,
    "historique_prix": [
     {
@@ -10185,7 +10857,7 @@
    "photo_url": "https://file.bienici.com/photo/safti-1-1688539_cdn.safti.fr_bien-photo_61_88_1688539_349a155f41e9a6de0f26ecf0e8a788189e5b47e7_rg.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:53+00:00",
-   "derniere_vue": "2026-12-01T04:53:25+00:00",
+   "derniere_vue": "2026-12-02T04:54:08+00:00",
    "prix_initial": 8950.0,
    "historique_prix": [
     {
@@ -10447,7 +11119,7 @@
    "photo_url": "https://file.bienici.com/photo/iad-france-2166494_images.playiad.com_property_broadcast_2026_11_23_01a20957e2213925b9a1f00b394561c0.jpg",
    "date_publication": "2026-11-25",
    "premiere_vue": "2026-11-26T04:54:13+00:00",
-   "derniere_vue": "2026-12-01T04:53:25+00:00",
+   "derniere_vue": "2026-12-02T04:54:08+00:00",
    "prix_initial": 6000.0,
    "historique_prix": [
     {
@@ -10633,7 +11305,7 @@
    "photo_url": "https://file.bienici.com/photo/iad-france-2166493_images.playiad.com_property_broadcast_2026_11_23_01a2096105ecc9b440fd6b3f8b384fc3.jpg",
    "date_publication": "2026-11-25",
    "premiere_vue": "2026-11-26T04:54:13+00:00",
-   "derniere_vue": "2026-12-01T04:53:25+00:00",
+   "derniere_vue": "2026-12-02T04:54:08+00:00",
    "prix_initial": 6000.0,
    "historique_prix": [
     {
@@ -10819,7 +11491,7 @@
    "photo_url": "https://file.bienici.com/photo/safti-1-1573164_cdn.safti.fr_bien-photo_51_73_1573164_c32142f1db20082fd7451302bd0041bfc283844c_rg-4.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:55+00:00",
-   "derniere_vue": "2026-12-01T04:53:25+00:00",
+   "derniere_vue": "2026-12-02T04:54:08+00:00",
    "prix_initial": 5750.0,
    "historique_prix": [
     {
@@ -11007,7 +11679,7 @@
    "photo_url": "https://media.immobilier.notaires.fr/inotr/media/29/85019/1910161/bbe35adc_VGA.jpg",
    "date_publication": "2026-02-27",
    "premiere_vue": "2026-10-14T08:53:35+00:00",
-   "derniere_vue": "2026-12-01T04:53:22+00:00",
+   "derniere_vue": "2026-12-02T04:54:06+00:00",
    "prix_initial": 6500.0,
    "historique_prix": [
     {
@@ -11261,7 +11933,7 @@
    "photo_url": "https://media.immobilier.notaires.fr/inotr/media/7/44037/1892059/912afcd1_VGA.jpg",
    "date_publication": "2026-01-21",
    "premiere_vue": "2026-10-14T08:53:35+00:00",
-   "derniere_vue": "2026-12-01T04:53:22+00:00",
+   "derniere_vue": "2026-12-02T04:54:06+00:00",
    "prix_initial": 7800.0,
    "historique_prix": [
     {
@@ -11414,7 +12086,7 @@
    "photo_url": "https://file.bienici.com/photo/safti-1-1742070_cdn.safti.fr_bien-photo_71_42_1742070_11c486ad4cc22b7b22ca585e0f0cd97db5fcd315_g.jpg",
    "date_publication": "2026-11-17",
    "premiere_vue": "2026-11-18T04:53:46+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 8000.0,
    "historique_prix": [
     {
@@ -11514,7 +12186,7 @@
    "photo_url": "https://file.bienici.com/photo/iad-france-2027042_images.playiad.com_property_broadcast_2026_05_19_019e3f27b7bb62034dcaf7c4761a266c.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-11-05T04:54:39+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 5550.0,
    "historique_prix": [
     {
@@ -12025,10 +12697,10 @@
    "ref_cadastrale": null,
    "typologie": "autre",
    "mode_vente": "gre_a_gre",
-   "photo_url": "https://img.paruvendu.fr/media_ext/photo.immonot.com/f3/96/L3Bob3RvX2xiYy9qcGcvdzE3MTA0MjgyNzYwOTg4MTAzXzE3MTA0MjgyNzYxMzIvdGVycmFpbnMtZGUtbG9pc2lycy1ib2lzLWV0YW5ncy1hLXZlbmRyZS1ib3NzYXktc3VyLWNsYWlzZS0zNzI5MC1pbmRyZS1ldC1sb2lyZS01MDAwLWV1cm9zLTEwNDA3OTEtMDAxLmpwZz9yYW__/__5kPTE3OTU3MzI0MjYwMDAmMjAyNjExMjcwOTAyNDg_rct?func=crop&w=1000&gravity=auto",
+   "photo_url": "https://img.paruvendu.fr/media_ext/photo.immonot.com/bd/5a/L3Bob3RvX2xiYy9qcGcvdzE3MTA0MjgyNzYwOTg4MTAzXzE3MTA0MjgyNzYxMzIvdGVycmFpbnMtZGUtbG9pc2lycy1ib2lzLWV0YW5ncy1hLXZlbmRyZS1ib3NzYXktc3VyLWNsYWlzZS0zNzI5MC1pbmRyZS1ldC1sb2lyZS01MDAwLWV1cm9zLTEwNDA3OTEtMDAxLmpwZz9yYW__/__5kPTE3OTYwNzgwMjYwMDAmMjAyNjEyMDEwOTMzMTg_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-10-16T07:34:59+00:00",
-   "derniere_vue": "2026-12-01T04:55:44+00:00",
+   "derniere_vue": "2026-12-02T04:56:16+00:00",
    "prix_initial": 5000.0,
    "historique_prix": [
     {
@@ -12264,7 +12936,7 @@
    "photo_url": "https://media.immobilier.notaires.fr/inotr/media/29/37007/2109205/2a20be6e_VGA.jpg",
    "date_publication": "2026-11-23",
    "premiere_vue": "2026-11-24T04:53:28+00:00",
-   "derniere_vue": "2026-12-01T04:53:23+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 8800.0,
    "historique_prix": [
     {
@@ -12490,7 +13162,7 @@
    "photo_url": "https://media.immobilier.notaires.fr/inotr/media/29/37007/2106579/410d2113_VGA.jpg",
    "date_publication": "2026-11-16",
    "premiere_vue": "2026-11-17T04:53:59+00:00",
-   "derniere_vue": "2026-12-01T04:53:23+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 9300.0,
    "historique_prix": [
     {
@@ -12730,7 +13402,7 @@
    "photo_url": "https://file.bienici.com/photo/safti-1-1731224_cdn.safti.fr_bien-photo_71_31_1731224_3c4dabb85622be9fba3396a9a91263cd2b134c3f_rg.jpg",
    "date_publication": "2026-11-18",
    "premiere_vue": "2026-11-19T04:53:28+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 8000.0,
    "historique_prix": [
     {
@@ -12988,7 +13660,7 @@
    "photo_url": "https://file.bienici.com/photo/hektor-Abie-Immobilier-17840_abieimmobilier.staticlbi.com_original_images_biens_1_1a4d8c500a8a417496f439d05017b309_photo_ffb5a45aed7e85c46e6a6ae12561d94b.jpg",
    "date_publication": "2026-11-14",
    "premiere_vue": "2026-11-15T04:53:50+00:00",
-   "derniere_vue": "2026-12-01T04:53:24+00:00",
+   "derniere_vue": "2026-12-02T04:54:07+00:00",
    "prix_initial": 9300.0,
    "historique_prix": [
     {
@@ -13414,7 +14086,7 @@
    "departement": "37",
    "commune": "Vouvray",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:56:03+00:00"
+   "derniere_vue": "2026-12-02T04:56:43+00:00"
   },
   {
    "id": "paruvendu:1288749473A1KIVHTE000",
@@ -13426,7 +14098,7 @@
    "departement": "37",
    "commune": "Cinais",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:55:59+00:00"
+   "derniere_vue": "2026-12-02T04:56:40+00:00"
   },
   {
    "id": "paruvendu:1291136766A1KIVHTE000",
@@ -13438,7 +14110,7 @@
    "departement": "37",
    "commune": "Cormery",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:55:57+00:00"
+   "derniere_vue": "2026-12-02T04:56:37+00:00"
   },
   {
    "id": "paruvendu:1294429312A1KIVHTE000",
@@ -13450,7 +14122,7 @@
    "departement": "37",
    "commune": "Rigny ussé",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:55:54+00:00"
+   "derniere_vue": "2026-12-02T04:56:34+00:00"
   },
   {
    "id": "paruvendu:1297775447A1KIVHTE000",
@@ -13462,19 +14134,7 @@
    "departement": "37",
    "commune": "Preuilly sur claise",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:55:50+00:00"
-  },
-  {
-   "id": "paruvendu:1261339264A1KIVHTE000",
-   "source": "paruvendu",
-   "url": "https://www.paruvendu.fr/immobilier/vente/terrain/1261339264A1KIVHTE000",
-   "titre": "Annonce vente terrain terrain de 18480m2 à Villeloin-coulangé (37460) - ParuVendu.fr ref 992765591343",
-   "prix": 11200.0,
-   "surface_m2": 18480.0,
-   "departement": "37",
-   "commune": "Villeloin-coulangé",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:55:41+00:00"
+   "derniere_vue": "2026-12-02T04:56:31+00:00"
   },
   {
    "id": "paruvendu:1295728648A1KIVHTE000",
@@ -13486,7 +14146,7 @@
    "departement": "37",
    "commune": "Champigny-sur-veude",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:55:39+00:00"
+   "derniere_vue": "2026-12-02T04:56:25+00:00"
   },
   {
    "id": "paruvendu:1291057130A1KIVHTE000",
@@ -13498,7 +14158,7 @@
    "departement": "37",
    "commune": "Savigny-en-véron",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:55:36+00:00"
+   "derniere_vue": "2026-12-02T04:56:22+00:00"
   },
   {
    "id": "paruvendu:1270551170A1KIVHTE000",
@@ -13510,7 +14170,19 @@
    "departement": "37",
    "commune": "Villeloin coulange",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:55:32+00:00"
+   "derniere_vue": "2026-12-02T04:56:19+00:00"
+  },
+  {
+   "id": "paruvendu:1261339264A1KIVHTE000",
+   "source": "paruvendu",
+   "url": "https://www.paruvendu.fr/immobilier/vente/terrain/1261339264A1KIVHTE000",
+   "titre": "Annonce vente terrain terrain de 18480m2 à Villeloin-coulangé (37460) - ParuVendu.fr ref 992765591343",
+   "prix": 11200.0,
+   "surface_m2": 18480.0,
+   "departement": "37",
+   "commune": "Villeloin-coulangé",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:56:13+00:00"
   },
   {
    "id": "paruvendu:1284109777A1KIVHTE000",
@@ -13522,7 +14194,7 @@
    "departement": "49",
    "commune": "Chemille en anjou",
    "motif_exclusion": "prix_m2_trop_eleve",
-   "derniere_vue": "2026-12-01T04:55:17+00:00"
+   "derniere_vue": "2026-12-02T04:55:58+00:00"
   },
   {
    "id": "paruvendu:1296052477A1KIVHTE000",
@@ -13534,7 +14206,7 @@
    "departement": "49",
    "commune": "Morannes",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:55:14+00:00"
+   "derniere_vue": "2026-12-02T04:55:55+00:00"
   },
   {
    "id": "paruvendu:1296549888A1KIVHTE000",
@@ -13546,31 +14218,7 @@
    "departement": "49",
    "commune": "Oree d'anjou",
    "motif_exclusion": "prix_m2_trop_eleve",
-   "derniere_vue": "2026-12-01T04:55:05+00:00"
-  },
-  {
-   "id": "paruvendu:1288102690A1KIVHTE000",
-   "source": "paruvendu",
-   "url": "https://www.paruvendu.fr/immobilier/vente/terrain/1288102690A1KIVHTE000",
-   "titre": "Annonce vente terrain terrain de 720m2 à Noyant villages (49490) - ParuVendu.fr ref 992784589045",
-   "prix": 14900.0,
-   "surface_m2": 720.0,
-   "departement": "49",
-   "commune": "Noyant villages",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:55:02+00:00"
-  },
-  {
-   "id": "paruvendu:1296319674A1KIVHTE000",
-   "source": "paruvendu",
-   "url": "https://www.paruvendu.fr/immobilier/vente/terrain/1296319674A1KIVHTE000",
-   "titre": "Annonce vente terrain terrain de 4460m2 à Villeveque (49140) - ParuVendu.fr ref 992791260430",
-   "prix": 11000.0,
-   "surface_m2": 4460.0,
-   "departement": "49",
-   "commune": "Villeveque",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:54:56+00:00"
+   "derniere_vue": "2026-12-02T04:55:46+00:00"
   },
   {
    "id": "paruvendu:1294735423A1KIVHTE000",
@@ -13582,7 +14230,31 @@
    "departement": "49",
    "commune": "La pellerine",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:54:54+00:00"
+   "derniere_vue": "2026-12-02T04:55:43+00:00"
+  },
+  {
+   "id": "paruvendu:1288102690A1KIVHTE000",
+   "source": "paruvendu",
+   "url": "https://www.paruvendu.fr/immobilier/vente/terrain/1288102690A1KIVHTE000",
+   "titre": "Annonce vente terrain terrain de 720m2 à Noyant villages (49490) - ParuVendu.fr ref 992784589045",
+   "prix": 14900.0,
+   "surface_m2": 720.0,
+   "departement": "49",
+   "commune": "Noyant villages",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:55:40+00:00"
+  },
+  {
+   "id": "paruvendu:1296319674A1KIVHTE000",
+   "source": "paruvendu",
+   "url": "https://www.paruvendu.fr/immobilier/vente/terrain/1296319674A1KIVHTE000",
+   "titre": "Annonce vente terrain terrain de 4460m2 à Villeveque (49140) - ParuVendu.fr ref 992791260430",
+   "prix": 11000.0,
+   "surface_m2": 4460.0,
+   "departement": "49",
+   "commune": "Villeveque",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:55:37+00:00"
   },
   {
    "id": "paruvendu:1295992076A1KIVHTE000",
@@ -13594,7 +14266,7 @@
    "departement": "44",
    "commune": "Saint-lumine-de-clisson",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:54:36+00:00"
+   "derniere_vue": "2026-12-02T04:55:22+00:00"
   },
   {
    "id": "paruvendu:1292731173A1KIVHTE000",
@@ -13606,7 +14278,7 @@
    "departement": "85",
    "commune": null,
    "motif_exclusion": "prix_plancher",
-   "derniere_vue": "2026-12-01T04:54:14+00:00"
+   "derniere_vue": "2026-12-02T04:55:00+00:00"
   },
   {
    "id": "paruvendu:1292034639A1KIVHTE000",
@@ -13618,7 +14290,7 @@
    "departement": "85",
    "commune": null,
    "motif_exclusion": "prix_plancher",
-   "derniere_vue": "2026-12-01T04:54:11+00:00"
+   "derniere_vue": "2026-12-02T04:54:57+00:00"
   },
   {
    "id": "paruvendu:1296972298A1KIVHTE000",
@@ -13630,7 +14302,7 @@
    "departement": "85",
    "commune": "La tranche sur mer",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:54:08+00:00"
+   "derniere_vue": "2026-12-02T04:54:55+00:00"
   },
   {
    "id": "paruvendu:1295050352A1KIVHTE000",
@@ -13642,7 +14314,7 @@
    "departement": "85",
    "commune": "La roche sur yon",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:54:05+00:00"
+   "derniere_vue": "2026-12-02T04:54:52+00:00"
   },
   {
    "id": "paruvendu:1295909765A1KIVHTE000",
@@ -13654,7 +14326,7 @@
    "departement": "85",
    "commune": "Terval",
    "motif_exclusion": "prix_m2_trop_eleve",
-   "derniere_vue": "2026-12-01T04:54:03+00:00"
+   "derniere_vue": "2026-12-02T04:54:49+00:00"
   },
   {
    "id": "paruvendu:1292849797A1KIVHTE000",
@@ -13666,7 +14338,7 @@
    "departement": "85",
    "commune": "Vouvant",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:57+00:00"
+   "derniere_vue": "2026-12-02T04:54:43+00:00"
   },
   {
    "id": "paruvendu:1294146821A1KIVHTE000",
@@ -13678,19 +14350,7 @@
    "departement": "85",
    "commune": "Mareuil-sur-lay-dissais",
    "motif_exclusion": "surface_hors_bornes",
-   "derniere_vue": "2026-12-01T04:53:54+00:00"
-  },
-  {
-   "id": "paruvendu:1296220059A1KIVHTE000",
-   "source": "paruvendu",
-   "url": "https://www.paruvendu.fr/immobilier/vente/terrain/1296220059A1KIVHTE000",
-   "titre": "Annonce vente terrain terrain de 613m2 à La tranche sur mer (85360) - ParuVendu.fr ref 992791174175",
-   "prix": 14400.0,
-   "surface_m2": 613.0,
-   "departement": "85",
-   "commune": "La tranche sur mer",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:50+00:00"
+   "derniere_vue": "2026-12-02T04:54:40+00:00"
   },
   {
    "id": "paruvendu:1291184911A1KIVHTE000",
@@ -13702,7 +14362,7 @@
    "departement": "85",
    "commune": "Beauvoir-sur-mer",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:47+00:00"
+   "derniere_vue": "2026-12-02T04:54:37+00:00"
   },
   {
    "id": "paruvendu:1296134476A1KIVHTE000",
@@ -13714,7 +14374,7 @@
    "departement": "85",
    "commune": "Brem sur mer",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:44+00:00"
+   "derniere_vue": "2026-12-02T04:54:34+00:00"
   },
   {
    "id": "paruvendu:1291070930A1KIVHTE000",
@@ -13726,283 +14386,19 @@
    "departement": "85",
    "commune": "Saint-martin-lars-en-sainte-hermine",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:42+00:00"
+   "derniere_vue": "2026-12-02T04:54:31+00:00"
   },
   {
-   "id": "bienici:safti-1-1724641",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/safti-1-1724641",
-   "titre": "Terrain de loisir 1705m2",
-   "prix": 12000.0,
-   "surface_m2": 1705.0,
-   "departement": "37",
-   "commune": "Beaumont-en-Véron",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:25+00:00"
-  },
-  {
-   "id": "bienici:safti-1-1688463",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/safti-1-1688463",
-   "titre": "1ha 7458 d'un seul tenant",
-   "prix": 12000.0,
-   "surface_m2": 17458.0,
-   "departement": "37",
-   "commune": "Chinon",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:25+00:00"
-  },
-  {
-   "id": "bienici:safti-1-1660300",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/safti-1-1660300",
-   "titre": "Super terrain forestier au calme et sans vis à vis !",
-   "prix": 11590.0,
-   "surface_m2": 19185.0,
-   "departement": "37",
-   "commune": "Huismes",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:25+00:00"
-  },
-  {
-   "id": "bienici:square-habitat-immo-facile-43154417",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/square-habitat-immo-facile-43154417",
-   "titre": "Terrain de loisirs Boussay",
-   "prix": 12000.0,
-   "surface_m2": 2290.0,
-   "departement": "37",
-   "commune": "Boussay",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:25+00:00"
-  },
-  {
-   "id": "bienici:immo-facile-59405849",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/immo-facile-59405849",
-   "titre": "TERRAIN DE LOISIRS (Coup de pêche)",
-   "prix": 14000.0,
-   "surface_m2": 1431.0,
-   "departement": "37",
-   "commune": "Noizay",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:25+00:00"
-  },
-  {
-   "id": "bienici:immo-facile-59405890",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/immo-facile-59405890",
-   "titre": "TERRAIN A LOISIRS, BORD DE CISSE",
-   "prix": 14000.0,
-   "surface_m2": 1431.0,
-   "departement": "37",
-   "commune": "Noizay",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:25+00:00"
-  },
-  {
-   "id": "bienici:netty-company36775kxb-land-1445",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/netty-company36775kxb-land-1445",
-   "titre": "Cave et jardin",
-   "prix": 11000.0,
-   "surface_m2": 88.0,
-   "departement": "37",
-   "commune": "Sainte-Maure-de-Touraine",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:25+00:00"
-  },
-  {
-   "id": "bienici:safti-1-1737391",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/safti-1-1737391",
-   "titre": "Parcelle de Bois Chêne et Epicéa bordure de route 3008m2  cave attenante",
-   "prix": 12000.0,
-   "surface_m2": 3008.0,
-   "departement": "37",
-   "commune": "Rigny-Ussé",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:25+00:00"
-  },
-  {
-   "id": "bienici:iad-france-1841942",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/iad-france-1841942",
-   "titre": "Vente Terrain 1 791 m²",
-   "prix": 11000.0,
-   "surface_m2": 1791.0,
-   "departement": "37",
-   "commune": "Savigny-en-Véron",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:25+00:00"
-  },
-  {
-   "id": "bienici:iad-france-2120844",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/iad-france-2120844",
-   "titre": "Vente Terrain 11 930 m²",
-   "prix": 12000.0,
-   "surface_m2": 11930.0,
-   "departement": "37",
-   "commune": "Champigny-sur-Veude",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:25+00:00"
-  },
-  {
-   "id": "bienici:iad-france-2093494",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/iad-france-2093494",
-   "titre": "Vente Terrain 100 m²",
-   "prix": 12000.0,
-   "surface_m2": 100.0,
-   "departement": "37",
-   "commune": "Rigny-Ussé",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:25+00:00"
-  },
-  {
-   "id": "bienici:iad-france-2025773",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/iad-france-2025773",
-   "titre": "Vente Terrain 1 191 m²",
-   "prix": 12500.0,
-   "surface_m2": 1191.0,
-   "departement": "37",
-   "commune": "Cormery",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:25+00:00"
-  },
-  {
-   "id": "bienici:iad-france-2151458",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/iad-france-2151458",
-   "titre": "Vente Terrain 3 940 m²",
-   "prix": 15000.0,
-   "surface_m2": 3940.0,
-   "departement": "37",
-   "commune": "Vouvray",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:25+00:00"
-  },
-  {
-   "id": "bienici:netty-company57318nup-land-710",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/netty-company57318nup-land-710",
-   "titre": "Terrain à vendre Chinon",
-   "prix": 14000.0,
-   "surface_m2": 4840.0,
-   "departement": "37",
-   "commune": "Chinon",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:25+00:00"
-  },
-  {
-   "id": "bienici:ag440414-561946160",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/ag440414-561946160",
-   "titre": "Terrain de loisirs Preuilly Sur Claise",
-   "prix": 13990.0,
-   "surface_m2": 4428.0,
-   "departement": "37",
-   "commune": "Preuilly-sur-Claise",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:25+00:00"
-  },
-  {
-   "id": "bienici:ag311656-548388734",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/ag311656-548388734",
-   "titre": "LA ROCHE-SUR-YON – LA BENETIÈRE – TERRAIN DE LOISIRS NON CONSTRUCTIBLE – PARCELLE DE 900 M² DANS UN CADRE NATUREL PRIVILÉGIÉ",
-   "prix": 14900.0,
-   "surface_m2": 900.0,
+   "id": "paruvendu:1296220059A1KIVHTE000",
+   "source": "paruvendu",
+   "url": "https://www.paruvendu.fr/immobilier/vente/terrain/1296220059A1KIVHTE000",
+   "titre": "Annonce vente terrain terrain de 613m2 à La tranche sur mer (85360) - ParuVendu.fr ref 992791174175",
+   "prix": 14400.0,
+   "surface_m2": 613.0,
    "departement": "85",
-   "commune": "La Roche-sur-Yon",
+   "commune": "La tranche sur mer",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:24+00:00"
-  },
-  {
-   "id": "bienici:ag743447-532300976",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/ag743447-532300976",
-   "titre": "Terrain",
-   "prix": 12500.0,
-   "surface_m2": 2535.0,
-   "departement": "85",
-   "commune": "Beauvoir-sur-Mer",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:24+00:00"
-  },
-  {
-   "id": "bienici:guy-hoquet-18-GT0130-6686",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/guy-hoquet-18-GT0130-6686",
-   "titre": "Terrain de loisirs Fontenay Le Comte 604 m2",
-   "prix": 12500.0,
-   "surface_m2": 604.0,
-   "departement": "85",
-   "commune": "Fontenay-le-Comte",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:24+00:00"
-  },
-  {
-   "id": "bienici:immo-facile-60057112",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/immo-facile-60057112",
-   "titre": "Terrain Sallertaine 6990 m2",
-   "prix": 11000.0,
-   "surface_m2": 6990.0,
-   "departement": "85",
-   "commune": "Sallertaine",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:24+00:00"
-  },
-  {
-   "id": "bienici:safti-1-1578683",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/safti-1-1578683",
-   "titre": "L'Ile d'Olonne, terrain agricole 2574m2.",
-   "prix": 14999.0,
-   "surface_m2": 2574.0,
-   "departement": "85",
-   "commune": "L'Île-d'Olonne",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:24+00:00"
-  },
-  {
-   "id": "bienici:safti-1-1555600",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/safti-1-1555600",
-   "titre": "Les Sables d'Olonne. Terrain agricole 2230m2",
-   "prix": 14500.0,
-   "surface_m2": 2230.0,
-   "departement": "85",
-   "commune": "Les Sables-d'Olonne",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:24+00:00"
-  },
-  {
-   "id": "bienici:immo-facile-58791362",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/immo-facile-58791362",
-   "titre": "À VENDRE ! TERRAIN DE LOISIRS AUX PORTES DE LA ROCHE-SUR-YON",
-   "prix": 10000.0,
-   "surface_m2": 362.0,
-   "departement": "85",
-   "commune": "La Ferrière",
-   "motif_exclusion": "prix_m2_trop_eleve",
-   "derniere_vue": "2026-12-01T04:53:24+00:00"
-  },
-  {
-   "id": "bienici:immo-facile-58580820",
-   "source": "bienici",
-   "url": "https://www.bienici.com/annonce/vente/immo-facile-58580820",
-   "titre": "Terrain idéal pour animaux 7470m²",
-   "prix": 12200.0,
-   "surface_m2": 7407.0,
-   "departement": "44",
-   "commune": "Saint-Lumine-de-Clisson",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:24+00:00"
+   "derniere_vue": "2026-12-02T04:54:19+00:00"
   },
   {
    "id": "bienici:adapt-immo-85002127649",
@@ -14014,7 +14410,7 @@
    "departement": "49",
    "commune": "Morannes",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:24+00:00"
+   "derniere_vue": "2026-12-02T04:54:08+00:00"
   },
   {
    "id": "bienici:safti-1-1657348",
@@ -14026,7 +14422,295 @@
    "departement": "49",
    "commune": "Durtal",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:24+00:00"
+   "derniere_vue": "2026-12-02T04:54:08+00:00"
+  },
+  {
+   "id": "bienici:safti-1-1724641",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/safti-1-1724641",
+   "titre": "Terrain de loisir 1705m2",
+   "prix": 12000.0,
+   "surface_m2": 1705.0,
+   "departement": "37",
+   "commune": "Beaumont-en-Véron",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:08+00:00"
+  },
+  {
+   "id": "bienici:safti-1-1688463",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/safti-1-1688463",
+   "titre": "1ha 7458 d'un seul tenant",
+   "prix": 12000.0,
+   "surface_m2": 17458.0,
+   "departement": "37",
+   "commune": "Chinon",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:08+00:00"
+  },
+  {
+   "id": "bienici:safti-1-1660300",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/safti-1-1660300",
+   "titre": "Super terrain forestier au calme et sans vis à vis !",
+   "prix": 11590.0,
+   "surface_m2": 19185.0,
+   "departement": "37",
+   "commune": "Huismes",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:08+00:00"
+  },
+  {
+   "id": "bienici:square-habitat-immo-facile-43154417",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/square-habitat-immo-facile-43154417",
+   "titre": "Terrain de loisirs Boussay",
+   "prix": 12000.0,
+   "surface_m2": 2290.0,
+   "departement": "37",
+   "commune": "Boussay",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:08+00:00"
+  },
+  {
+   "id": "bienici:immo-facile-59405849",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/immo-facile-59405849",
+   "titre": "TERRAIN DE LOISIRS (Coup de pêche)",
+   "prix": 14000.0,
+   "surface_m2": 1431.0,
+   "departement": "37",
+   "commune": "Noizay",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:08+00:00"
+  },
+  {
+   "id": "bienici:immo-facile-59405890",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/immo-facile-59405890",
+   "titre": "TERRAIN A LOISIRS, BORD DE CISSE",
+   "prix": 14000.0,
+   "surface_m2": 1431.0,
+   "departement": "37",
+   "commune": "Noizay",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:08+00:00"
+  },
+  {
+   "id": "bienici:netty-company36775kxb-land-1445",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/netty-company36775kxb-land-1445",
+   "titre": "Cave et jardin",
+   "prix": 11000.0,
+   "surface_m2": 88.0,
+   "departement": "37",
+   "commune": "Sainte-Maure-de-Touraine",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:08+00:00"
+  },
+  {
+   "id": "bienici:safti-1-1737391",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/safti-1-1737391",
+   "titre": "Parcelle de Bois Chêne et Epicéa bordure de route 3008m2  cave attenante",
+   "prix": 12000.0,
+   "surface_m2": 3008.0,
+   "departement": "37",
+   "commune": "Rigny-Ussé",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:08+00:00"
+  },
+  {
+   "id": "bienici:iad-france-1841942",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/iad-france-1841942",
+   "titre": "Vente Terrain 1 791 m²",
+   "prix": 11000.0,
+   "surface_m2": 1791.0,
+   "departement": "37",
+   "commune": "Savigny-en-Véron",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:08+00:00"
+  },
+  {
+   "id": "bienici:iad-france-2120844",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/iad-france-2120844",
+   "titre": "Vente Terrain 11 930 m²",
+   "prix": 12000.0,
+   "surface_m2": 11930.0,
+   "departement": "37",
+   "commune": "Champigny-sur-Veude",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:08+00:00"
+  },
+  {
+   "id": "bienici:iad-france-2093494",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/iad-france-2093494",
+   "titre": "Vente Terrain 100 m²",
+   "prix": 12000.0,
+   "surface_m2": 100.0,
+   "departement": "37",
+   "commune": "Rigny-Ussé",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:08+00:00"
+  },
+  {
+   "id": "bienici:iad-france-2025773",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/iad-france-2025773",
+   "titre": "Vente Terrain 1 191 m²",
+   "prix": 12500.0,
+   "surface_m2": 1191.0,
+   "departement": "37",
+   "commune": "Cormery",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:08+00:00"
+  },
+  {
+   "id": "bienici:iad-france-2151458",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/iad-france-2151458",
+   "titre": "Vente Terrain 3 940 m²",
+   "prix": 15000.0,
+   "surface_m2": 3940.0,
+   "departement": "37",
+   "commune": "Vouvray",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:08+00:00"
+  },
+  {
+   "id": "bienici:netty-company57318nup-land-710",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/netty-company57318nup-land-710",
+   "titre": "Terrain à vendre Chinon",
+   "prix": 14000.0,
+   "surface_m2": 4840.0,
+   "departement": "37",
+   "commune": "Chinon",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:08+00:00"
+  },
+  {
+   "id": "bienici:ag440414-561946160",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/ag440414-561946160",
+   "titre": "Terrain de loisirs Preuilly Sur Claise",
+   "prix": 13990.0,
+   "surface_m2": 4428.0,
+   "departement": "37",
+   "commune": "Preuilly-sur-Claise",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:08+00:00"
+  },
+  {
+   "id": "notaires:1869425",
+   "source": "notaires",
+   "url": "https://www.immobilier.notaires.fr/fr/annonce-immo/vente/terrain/jaulnay-37/1869425",
+   "titre": "Terrain 2555 m² – Jaulnay",
+   "prix": 13000.0,
+   "surface_m2": 2555.0,
+   "departement": "37",
+   "commune": "Jaulnay",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:07+00:00"
+  },
+  {
+   "id": "bienici:ag311656-548388734",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/ag311656-548388734",
+   "titre": "LA ROCHE-SUR-YON – LA BENETIÈRE – TERRAIN DE LOISIRS NON CONSTRUCTIBLE – PARCELLE DE 900 M² DANS UN CADRE NATUREL PRIVILÉGIÉ",
+   "prix": 14900.0,
+   "surface_m2": 900.0,
+   "departement": "85",
+   "commune": "La Roche-sur-Yon",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:07+00:00"
+  },
+  {
+   "id": "bienici:ag743447-532300976",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/ag743447-532300976",
+   "titre": "Terrain",
+   "prix": 12500.0,
+   "surface_m2": 2535.0,
+   "departement": "85",
+   "commune": "Beauvoir-sur-Mer",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:07+00:00"
+  },
+  {
+   "id": "bienici:guy-hoquet-18-GT0130-6686",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/guy-hoquet-18-GT0130-6686",
+   "titre": "Terrain de loisirs Fontenay Le Comte 604 m2",
+   "prix": 12500.0,
+   "surface_m2": 604.0,
+   "departement": "85",
+   "commune": "Fontenay-le-Comte",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:07+00:00"
+  },
+  {
+   "id": "bienici:immo-facile-60057112",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/immo-facile-60057112",
+   "titre": "Terrain Sallertaine 6990 m2",
+   "prix": 11000.0,
+   "surface_m2": 6990.0,
+   "departement": "85",
+   "commune": "Sallertaine",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:07+00:00"
+  },
+  {
+   "id": "bienici:safti-1-1578683",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/safti-1-1578683",
+   "titre": "L'Ile d'Olonne, terrain agricole 2574m2.",
+   "prix": 14999.0,
+   "surface_m2": 2574.0,
+   "departement": "85",
+   "commune": "L'Île-d'Olonne",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:07+00:00"
+  },
+  {
+   "id": "bienici:safti-1-1555600",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/safti-1-1555600",
+   "titre": "Les Sables d'Olonne. Terrain agricole 2230m2",
+   "prix": 14500.0,
+   "surface_m2": 2230.0,
+   "departement": "85",
+   "commune": "Les Sables-d'Olonne",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:07+00:00"
+  },
+  {
+   "id": "bienici:immo-facile-58791362",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/immo-facile-58791362",
+   "titre": "À VENDRE ! TERRAIN DE LOISIRS AUX PORTES DE LA ROCHE-SUR-YON",
+   "prix": 10000.0,
+   "surface_m2": 362.0,
+   "departement": "85",
+   "commune": "La Ferrière",
+   "motif_exclusion": "prix_m2_trop_eleve",
+   "derniere_vue": "2026-12-02T04:54:07+00:00"
+  },
+  {
+   "id": "bienici:immo-facile-58580820",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/immo-facile-58580820",
+   "titre": "Terrain idéal pour animaux 7470m²",
+   "prix": 12200.0,
+   "surface_m2": 7407.0,
+   "departement": "44",
+   "commune": "Saint-Lumine-de-Clisson",
+   "motif_exclusion": "prix_plafond",
+   "derniere_vue": "2026-12-02T04:54:07+00:00"
   },
   {
    "id": "bienici:guy-hoquet-18-GT0130-6901",
@@ -14038,7 +14722,7 @@
    "departement": "85",
    "commune": "Longèves",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:24+00:00"
+   "derniere_vue": "2026-12-02T04:54:07+00:00"
   },
   {
    "id": "bienici:iad-france-2075724",
@@ -14050,7 +14734,7 @@
    "departement": "85",
    "commune": "Mareuil-sur-Lay-Dissais",
    "motif_exclusion": "surface_hors_bornes",
-   "derniere_vue": "2026-12-01T04:53:24+00:00"
+   "derniere_vue": "2026-12-02T04:54:07+00:00"
   },
   {
    "id": "bienici:iad-france-1913835",
@@ -14062,7 +14746,7 @@
    "departement": "44",
    "commune": "Saint-Lumine-de-Clisson",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:24+00:00"
+   "derniere_vue": "2026-12-02T04:54:07+00:00"
   },
   {
    "id": "bienici:century-21-202_3601_1828",
@@ -14074,7 +14758,7 @@
    "departement": "85",
    "commune": "Les Sables-d'Olonne",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:24+00:00"
+   "derniere_vue": "2026-12-02T04:54:07+00:00"
   },
   {
    "id": "notaires:1979114",
@@ -14085,18 +14769,6 @@
    "surface_m2": 6191.0,
    "departement": "49",
    "commune": "Beaufort-en-Anjou",
-   "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-01T04:53:23+00:00"
-  },
-  {
-   "id": "notaires:1869425",
-   "source": "notaires",
-   "url": "https://www.immobilier.notaires.fr/fr/annonce-immo/vente/terrain/jaulnay-37/1869425",
-   "titre": "Terrain 2555 m² – Jaulnay",
-   "prix": 13000.0,
-   "surface_m2": 2555.0,
-   "departement": "37",
-   "commune": "Jaulnay",
    "motif_exclusion": "prix_plafond",
    "derniere_vue": "2026-12-01T04:53:23+00:00"
   },
@@ -19187,25 +19859,25 @@
  "collectes": [
   {
    "source": "bienici",
-   "fin": "2026-12-01T04:53:25+00:00",
-   "vues": 71,
+   "fin": "2026-12-02T04:54:08+00:00",
+   "vues": 72,
    "nouvelles": 1,
    "exclues": 29,
    "erreur": null
   },
   {
    "source": "notaires",
-   "fin": "2026-12-01T04:53:23+00:00",
-   "vues": 8,
-   "nouvelles": 0,
-   "exclues": 2,
+   "fin": "2026-12-02T04:54:07+00:00",
+   "vues": 9,
+   "nouvelles": 2,
+   "exclues": 1,
    "erreur": null
   },
   {
    "source": "paruvendu",
-   "fin": "2026-12-01T04:56:03+00:00",
-   "vues": 41,
-   "nouvelles": 0,
+   "fin": "2026-12-02T04:56:43+00:00",
+   "vues": 40,
+   "nouvelles": 1,
    "exclues": 27,
    "erreur": null
   }
