@@ -1,6 +1,13 @@
 {
- "genere_le": "2026-12-16T04:56:57+00:00",
+ "genere_le": "2026-12-17T04:57:18+00:00",
  "journal": [
+  {
+   "date": "2026-12-17",
+   "nouvelles": [
+    "bienici:century-21-202_3376_3280"
+   ],
+   "vendues": []
+  },
   {
    "date": "2026-12-15",
    "nouvelles": [],
@@ -88,16 +95,6 @@
      "prix": 8000.0
     }
    ]
-  },
-  {
-   "date": "2026-12-02",
-   "nouvelles": [
-    "notaires:2112288",
-    "notaires:2112277",
-    "bienici:entities-1043027-3972782",
-    "paruvendu:1298113811A1KIVHTE000"
-   ],
-   "vendues": []
   }
  ],
  "annonces": [
@@ -281,7 +278,7 @@
    "photo_url": "https://file.bienici.com/photo/iad-france-1911926_images.playiad.com_property_broadcast_2026_11_25_01a214797e85a1964034f60e38a3e6f1.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-11-05T04:54:39+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 13500.0,
    "historique_prix": [
     {
@@ -439,7 +436,7 @@
    "photo_url": "https://file.bienici.com/photo/dr-house-immo-1-1145430_images.drhouse-immo.com_images_full_HD_filigrane_1_bandeau_1_5_1_vente_145430_1.jpg_1790861314",
    "date_publication": "2026-10-01",
    "premiere_vue": "2026-10-14T08:53:52+00:00",
-   "derniere_vue": "2026-12-16T04:53:34+00:00",
+   "derniere_vue": "2026-12-17T04:53:42+00:00",
    "prix_initial": 7000.0,
    "historique_prix": [
     {
@@ -625,7 +622,7 @@
    "photo_url": "https://file.bienici.com/photo/hektor-chantimmo85-8540_chantimmo.staticlbi.com_original_images_biens_1_6c09d3dd4adacedecae54d8ea284c222_9c83372b5907cce6202dc1b64f2d37a5.jpg",
    "date_publication": "2026-09-25",
    "premiere_vue": "2026-10-14T08:53:39+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 11000.0,
    "historique_prix": [
     {
@@ -735,7 +732,7 @@
    "photo_url": "https://media.immobilier.notaires.fr/inotr/media/29/37034/2112277/ee19a03d_VGA.jpg",
    "date_publication": "2026-12-01",
    "premiere_vue": "2026-12-02T04:54:07+00:00",
-   "derniere_vue": "2026-12-16T04:53:32+00:00",
+   "derniere_vue": "2026-12-17T04:53:39+00:00",
    "prix_initial": 13780.0,
    "historique_prix": [
     {
@@ -1039,7 +1036,7 @@
    "photo_url": "https://media.immobilier.notaires.fr/inotr/media/29/37034/2112288/d443d7d3_VGA.jpg",
    "date_publication": "2026-12-01",
    "premiere_vue": "2026-12-02T04:54:06+00:00",
-   "derniere_vue": "2026-12-16T04:53:32+00:00",
+   "derniere_vue": "2026-12-17T04:53:39+00:00",
    "prix_initial": 8100.0,
    "historique_prix": [
     {
@@ -1214,7 +1211,7 @@
    "photo_url": "https://file.bienici.com/photo/safti-1-1711909_cdn.safti.fr_bien-photo_71_11_1711909_d50a978bb1c89b948a71620fbe834cb86e6f3560_rg-2.jpg",
    "date_publication": "2026-09-12",
    "premiere_vue": "2026-10-14T08:53:39+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 15000.0,
    "historique_prix": [
     {
@@ -1383,7 +1380,7 @@
    "photo_url": "https://file.bienici.com/photo/guy-hoquet-18-GT0130-6749_d2m2j20yzublln.cloudfront.net_202_347839_6c10daaa-109a-583f-b4f7-74879c8b16e3.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:41+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 15000.0,
    "historique_prix": [
     {
@@ -1686,7 +1683,7 @@
    "photo_url": "https://file.bienici.com/photo/iad-france-2096704_images.playiad.com_property_broadcast_2026_08_26_01a03d6dd365cc3972d97214303d44e1.jpg",
    "date_publication": "2026-11-04",
    "premiere_vue": "2026-11-05T04:54:40+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 14000.0,
    "historique_prix": [
     {
@@ -1810,7 +1807,7 @@
    "photo_url": "https://file.bienici.com/photo/netty-company35657aol-land-76_img.netty.immo_productw_company35657aol_2_VT076_1794493267_VT076_3_original.jpg",
    "date_publication": "2026-11-13",
    "premiere_vue": "2026-11-14T05:00:14+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 13900.0,
    "historique_prix": [
     {
@@ -1942,8 +1939,8 @@
    "id": "bienici:apimo-87512572",
    "source": "bienici",
    "url": "https://www.bienici.com/annonce/vente/apimo-87512572",
-   "titre": "SAINT-URBAIN – BELLE SAPINIÈRE DE 5 020 M², UNE OPPORTUNITÉ FONCIÈRE AU CŒUR DE LA NATURE",
-   "description": "Vous souhaitez acquérir une parcelle boisée, diversifier votre patrimoine foncier ou concrétiser un projet forestier. Découvrez cette sapinière située à Saint-Urbain, en Vendée, dans un environnement naturel offrant une agréable vue dégagée sur la verdure.\n\nUN TERRAIN BOISÉ AUX BELLES POSSIBILITÉS\n\nD’une superficie de plus d’un demi-hectare, la parcelle se compose de conifères d’environ 15 à 20 mètres de hauteur, plantés en rangées régulières. Cette configuration présente un intérêt pour les acquéreurs désireux de constituer un patrimoine forestier ou d’envisager une gestion du peuplement sur le long terme.\n\nQue vous soyez amateur de nature, particulier souhaitant investir dans le foncier ou propriétaire forestier à la recherche d’une parcelle complémentaire, ce terrain mérite votre attention.\n\nUN PATRIMOINE NATUREL À VALORISER\n\nLa présence d’arbres déjà développés offre la possibilité d’étudier une valorisation du bois. Selon vos objectifs, vous pourrez envisager l’entretien du peuplement, sa conservation ou une éventuelle exploitation forestière, dans le respect des réglementations applicables.\n\nLa qualité du bois et les possibilités d’exploitation pourront être évaluées par un professionnel afin de définir un projet adapté aux caractéristiques de la parcelle.\n\nUNE OPPORTUNITÉ FONCIÈRE À PRIX ACCESSIBLE\n\nCe terrain non constructible et non viabilisé s’adresse aux acquéreurs souhaitant devenir propriétaires d’un espace boisé. Il constitue une belle occasion d’enrichir votre patrimoine naturel et d’envisager sa transmission aux générations futures.\n\nPrix de vente : 9 000 €.\nHonoraires à la charge du vendeur.\n\nVenez découvrir sur place la configuration du terrain, son peuplement et son environnement afin d’apprécier son intérêt pour votre projet.\n\nContactez-moi pour obtenir davantage de renseignements ou organiser une visite !\n\nMargarita PONTES\nConseillère en immobilier – Youlive Immobilier\n<span class=\"importDescriptionDecorator\" data-type=\"phone\">06 36 39 69 31</span>\n<span class=\"importDescriptionDecorator\" data-type=\"email\">margarita.pontes@youlive-immobilier.fr</span>\n\nInformations sur les risques : www.georisques.gouv.fr",
+   "titre": "SAINT-URBAIN (85) – PLUS DE 5 000 M² DE TERRAIN BOISÉ",
+   "description": "Vous recherchez un bien foncier qui sort de l’ordinaire. Découvrez cette sapinière située à Saint-Urbain, en Vendée, une belle occasion d’acquérir un espace naturel à un prix accessible et de concrétiser un projet différent des acquisitions immobilières traditionnelles.\n\nUN BEL ENSEMBLE FORESTIER\n\nDans un environnement verdoyant, cette parcelle se compose de conifères atteignant environ 15 à 20 mètres de hauteur, plantés en rangées régulières. La disposition des arbres et leur développement offrent une configuration intéressante pour les personnes souhaitant s’engager dans un projet forestier.\n\nLe cadre naturel et la vue dégagée sur la végétation environnante séduiront également les amoureux des espaces boisés.\n\nDU BOIS SUR PIED : UN POTENTIEL À VALORISER\n\nLa présence d’arbres déjà développés mérite une attention particulière pour les acquéreurs intéressés par une éventuelle exploitation du bois.\n\nUne expertise forestière permettra d’évaluer la qualité des essences présentes, leur état sanitaire, le volume de bois disponible ainsi que les perspectives de valorisation. Les interventions pourront être envisagées dans le respect de la réglementation forestière en vigueur.\n\nUN INVESTISSEMENT FONCIER POUR L’AVENIR\n\nQue vous soyez un particulier souhaitant diversifier ses acquisitions, un propriétaire forestier désireux d’étendre son domaine ou un passionné de nature, cette propriété offre la possibilité de constituer un patrimoine à transmettre aux générations futures.\n\nCARACTÉRISTIQUES DU BIEN\n\nTerrain non constructible et non viabilisé.\nHonoraires à la charge du vendeur.\n\nNe passez pas à côté de cette opportunité foncière !\n\nContactez-moi dès maintenant pour obtenir davantage de renseignements ou organiser une visite.\n\nMargarita PONTES\nConseillère en immobilier – Youlive Immobilier\n<span class=\"importDescriptionDecorator\" data-type=\"phone\">06 36 39 69 31</span>\n[<span class=\"importDescriptionDecorator\" data-type=\"email\">margarita.pontes@youlive-immobilier.fr</span>](mailto\\:<span class=\"importDescriptionDecorator\" data-type=\"email\">margarita.pontes@youlive-immobilier.fr</span>)\n\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : [www.georisques.gouv.fr](http://www.georisques.gouv.fr).",
    "prix": 9000.0,
    "surface_m2": 5020.0,
    "prix_m2": 1.79,
@@ -1960,7 +1957,7 @@
    "photo_url": "https://file.bienici.com/photo/apimo-87512572_media.apimo.pro_cache_02041f017410192389f195d7224bcc1f_d3b936ca13_1448-original.jpg",
    "date_publication": "2026-10-22",
    "premiere_vue": "2026-10-23T03:54:11+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 9000.0,
    "historique_prix": [
     {
@@ -2116,7 +2113,7 @@
    "photo_url": "https://file.bienici.com/photo/entities-1043027-3972782_docs.entities.fr__MaisonsFranceConfort_14229111_terrain-annonce-cp2729209.jpeg",
    "date_publication": "2026-12-01",
    "premiere_vue": "2026-12-02T04:54:08+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 14000.0,
    "historique_prix": [
     {
@@ -2227,7 +2224,7 @@
    "photo_url": "https://file.bienici.com/photo/safti-1-1708764_cdn.safti.fr_bien-photo_71_08_1708764_e588bb6bb7c7590acd4dc75e1a3558453b4e36f4_g.jpg",
    "date_publication": "2026-10-05",
    "premiere_vue": "2026-10-14T08:53:39+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 13500.0,
    "historique_prix": [
     {
@@ -2377,7 +2374,7 @@
    "photo_url": "https://file.bienici.com/photo/century-21-202_3580_1585_images.century21.fr_202_3580_c21_202_3580_1585_1_4C9F96F1-3F77-4476-BBD2-07C22208D147.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:43+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 8000.0,
    "historique_prix": [
     {
@@ -2626,7 +2623,7 @@
    "photo_url": "https://file.bienici.com/photo/citya-1-134-TTER103291_dqcwxbr1h80rn.cloudfront.net_200_185108_31aee561-ace2-53bd-9877-961f060ccfb7.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:53+00:00",
-   "derniere_vue": "2026-12-16T04:53:34+00:00",
+   "derniere_vue": "2026-12-17T04:53:42+00:00",
    "prix_initial": 12500.0,
    "historique_prix": [
     {
@@ -2881,7 +2878,7 @@
    "photo_url": "https://media.immobilier.notaires.fr/inotr/media/29/85093/1897261/a9b25b68_VGA.jpg",
    "date_publication": "2026-01-29",
    "premiere_vue": "2026-10-14T08:53:34+00:00",
-   "derniere_vue": "2026-12-16T04:53:31+00:00",
+   "derniere_vue": "2026-12-17T04:53:38+00:00",
    "prix_initial": 7500.0,
    "historique_prix": [
     {
@@ -3044,7 +3041,7 @@
    "photo_url": "https://file.bienici.com/photo/iad-france-2120818_images.playiad.com_property_broadcast_2026_09_18_01a0b358bbecfa206347be38a860b98a.jpg",
    "date_publication": "2026-11-04",
    "premiere_vue": "2026-11-05T04:54:39+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 7000.0,
    "historique_prix": [
     {
@@ -3250,7 +3247,7 @@
    "photo_url": "https://file.bienici.com/photo/immo-facile-57170933_media.immo-facile.com_office20_ablimm832052022_catalog_images_pr_p_5_7_1_7_0_9_3_3_57170933a.jpg_DATEMAJ_21_03_2025-06_20_31",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:47+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 3500.0,
    "historique_prix": [
     {
@@ -3509,7 +3506,7 @@
    "photo_url": "https://file.bienici.com/photo/ag440414-542383610_photos.ubiflow.net_440414_542383610_photos_1.jpg_INSOON_EB_5512801818_20260725182318",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:49+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 14000.0,
    "historique_prix": [
     {
@@ -3630,7 +3627,7 @@
    "photo_url": "https://file.bienici.com/photo/immo-facile-57516602_media.immo-facile.com_office20_ablimm832052022_catalog_images_pr_p_5_7_5_1_6_6_0_2_57516602a.jpg_DATEMAJ_21_03_2025-06_23_38",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:47+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 4950.0,
    "historique_prix": [
     {
@@ -3892,7 +3889,7 @@
    "photo_url": "https://file.bienici.com/photo/iad-france-2060795_images.playiad.com_property_broadcast_2026_07_03_019f28c1281c30f492e08b0ace8c520d.jpg",
    "date_publication": "2026-11-04",
    "premiere_vue": "2026-11-05T04:54:39+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 13000.0,
    "historique_prix": [
     {
@@ -4104,7 +4101,7 @@
    "photo_url": "https://file.bienici.com/photo/guy-hoquet-18-GT0130-6687_d2m2j20yzublln.cloudfront.net_202_347515_5cd9cf14-2762-5f4e-86ab-ac056d54fc47.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:41+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 9500.0,
    "historique_prix": [
     {
@@ -4473,7 +4470,7 @@
    "photo_url": "https://file.bienici.com/photo/immo-facile-61358258_media.immo-facile.com_office20_ablimm832052022_catalog_images_pr_p_6_1_3_5_8_2_5_8_61358258a.jpg_DATEMAJ_17_08_2026-22_57_24",
    "date_publication": "2026-08-18",
    "premiere_vue": "2026-10-14T08:53:46+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 3000.0,
    "historique_prix": [
     {
@@ -4701,7 +4698,7 @@
    "photo_url": "https://file.bienici.com/photo/safti-1-1694794_cdn.safti.fr_bien-photo_61_94_1694794_8bcbfc59a348173e2d74894d897faf2501257820_rg-9.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:52+00:00",
-   "derniere_vue": "2026-12-16T04:53:34+00:00",
+   "derniere_vue": "2026-12-17T04:53:42+00:00",
    "prix_initial": 9900.0,
    "historique_prix": [
     {
@@ -4824,7 +4821,7 @@
    "photo_url": "https://file.bienici.com/photo/iad-france-2158885_images.playiad.com_property_broadcast_2026_11_03_01a1a0b69c03620a6a8cf6a432e9aae9.jpg",
    "date_publication": "2026-12-11",
    "premiere_vue": "2026-12-12T04:53:47+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 12000.0,
    "historique_prix": [
     {
@@ -5012,10 +5009,10 @@
    "ref_cadastrale": null,
    "typologie": "autre",
    "mode_vente": "gre_a_gre",
-   "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/43/33/L29mZmljZTcvYWdlbmNlXzI0MDUwNzA5NTQvY2F0YWxvZy9pbWFnZXMvcHJfd2ViLzEvNC8yLzMvOS83LzkvNC8xNDIzOTc5NGEuanBnP0RBVEVNQUo9MTAvMDEvMjAyNi0xMToyODowNCYyMDI2MTIxNTA3NDc0MA_rct?func=crop&w=1000&gravity=auto",
+   "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/61/e2/L29mZmljZTcvYWdlbmNlXzI0MDUwNzA5NTQvY2F0YWxvZy9pbWFnZXMvcHJfd2ViLzEvNC8yLzMvOS83LzkvNC8xNDIzOTc5NGEuanBnP0RBVEVNQUo9MTAvMDEvMjAyNi0xMToyODowNCYyMDI2MTIxNjA4MDIwNg_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-10-14T08:54:02+00:00",
-   "derniere_vue": "2026-12-16T04:53:48+00:00",
+   "derniere_vue": "2026-12-17T04:53:52+00:00",
    "prix_initial": 8900.0,
    "historique_prix": [
     {
@@ -5268,7 +5265,7 @@
    "photo_url": "https://file.bienici.com/photo/netty-company54266xoj-land-140_img.netty.immo_productcw_company54266xoj_2_VT140_1751979995_VT140_1_original.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:55+00:00",
-   "derniere_vue": "2026-12-16T04:53:34+00:00",
+   "derniere_vue": "2026-12-17T04:53:42+00:00",
    "prix_initial": 7000.0,
    "historique_prix": [
     {
@@ -5407,7 +5404,7 @@
    "photo_url": "https://file.bienici.com/photo/century-21-202_3601_1827_images.century21.fr_202_3601_c21_202_3601_1827_1_4F0A1AFF-94B9-4222-BCD1-1CD7461DA735.jpg",
    "date_publication": "2026-11-06",
    "premiere_vue": "2026-11-06T04:54:04+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 9000.0,
    "historique_prix": [
     {
@@ -5835,7 +5832,7 @@
    "photo_url": "https://file.bienici.com/photo/hektor-ligeria37-2400_ligeria.staticlbi.com_original_images_biens_1_38956c855f5bbd4ed03a8fab62da2d4f_photo_361a47a2871a1907107e6adc95da6999.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:55+00:00",
-   "derniere_vue": "2026-12-16T04:53:34+00:00",
+   "derniere_vue": "2026-12-17T04:53:42+00:00",
    "prix_initial": 5000.0,
    "historique_prix": [
     {
@@ -5928,7 +5925,7 @@
    "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/31/c0/L29mZmljZTcvbGFkcmVzc2VfdmVydG91L2NhdGFsb2cvaW1hZ2VzL3ByX3AvMS80LzYvMS81LzYvMy84LzE0NjE1NjM4YS5qcGc_REFURU1BSj0zMC8xMS8yMDI2LTE2OjUxOjQ4JjIwMjYxMjE1MDcxMjUw_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-12-02T04:54:22+00:00",
-   "derniere_vue": "2026-12-16T04:53:51+00:00",
+   "derniere_vue": "2026-12-17T04:53:58+00:00",
    "prix_initial": 9500.0,
    "historique_prix": [
     {
@@ -6176,7 +6173,7 @@
    "photo_url": "https://file.bienici.com/photo/immo-facile-57170856_media.immo-facile.com_office20_ablimm832052022_catalog_images_pr_p_5_7_1_7_0_8_5_6_57170856a.jpg_DATEMAJ_20_11_2025-13_28_04",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:47+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 5750.0,
    "historique_prix": [
     {
@@ -6369,6 +6366,165 @@
    }
   },
   {
+   "id": "bienici:century-21-202_3376_3280",
+   "source": "bienici",
+   "url": "https://www.bienici.com/annonce/vente/century-21-202_3376_3280",
+   "titre": "",
+   "description": "Terrain boisé non constructible 871 m² avec verger - Exclusivité C21 La Tranche sur Mer<br>CENTURY 21 Côte de Lumière vous propose en exclusivité cette belle parcelle boisée de 871 m² située à La Tranche-sur-Mer (85360), idéalement placée en lisière du bourg et bordant les prairies du marais.<br>À moins de 100 mètres des premières habitations, ce terrain de loisirs offre un cadre verdoyant, calme et ombragé grâce à ses arbres de haute tige et à ses anciens arbres fruitiers. Son accès direct par un chemin communal permet de s'y rendre et de l'entretenir aisément en toute saison.<br>Règles d'urbanisme (PLU) : le terrain est classé en zone naturelle Nj2 (non constructible). Afin de préserver l'identité naturelle du site, aucune construction ni abri de jardin n'est autorisé et le boisement existant doit être conservé. C'est une opportunité rare pour profiter d'un espace nature privé, entretenir un verger existant ou disposer d'un lieu de détente au calme en Vendée.<br>Surface du terrain : 871 m².<br>Pour obtenir plus de renseignements ou organiser une visite sur place, contactez votre agence immobilière CENTURY 21 Côte de Lumière à La Tranche-sur-Mer.",
+   "prix": 10000.0,
+   "surface_m2": 871.0,
+   "prix_m2": 11.48,
+   "departement": "85",
+   "commune": "La Tranche-sur-Mer",
+   "code_insee": "85294",
+   "code_postal": "85360",
+   "lat": 46.35552004032477,
+   "lon": -1.4519118167969827,
+   "precision_geo": "approx",
+   "ref_cadastrale": null,
+   "typologie": "bois",
+   "mode_vente": "gre_a_gre",
+   "photo_url": "https://file.bienici.com/photo/century-21-202_3376_3280_images.century21.fr_202_3376_c21_202_3376_3280_1_EF4B7C90-C35A-4D6D-985A-AC9227F2DF0F.jpg",
+   "date_publication": "2026-12-17",
+   "premiere_vue": "2026-12-17T04:53:41+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
+   "prix_initial": 10000.0,
+   "historique_prix": [
+    {
+     "date": "2026-12-17",
+     "prix": 10000.0
+    }
+   ],
+   "score": 38.7,
+   "s_decote": 0.0,
+   "s_mutation": 8.7,
+   "s_acces": 15.0,
+   "s_rarete": 15.0,
+   "confiance": "moyenne",
+   "explications": [
+    "Décote : 11.48 €/m² contre une médiane DVF de 0.32 €/m² (département, 43 ventes) soit 3588 % du marché.",
+    "Mutation : zone Nj2 à 80 m de la zone constructible la plus proche.",
+    "Mutation : OAP (projet d'aménagement) à 188 m.",
+    "Mutation freinée : dans un périmètre de PPR, loi Littoral (espaces proches du rivage).",
+    "Mutation : position approximative (rayon de quelques centaines de mètres), facteur atténué.",
+    "Accès : voie publique (route empierrée) à 5 m.",
+    "Usage : réseaux probablement à proximité (zone urbanisée ≤ 100 m ou annonce).",
+    "Contraintes : périmètre PPR au point.",
+    "Rareté : littoral à 0 km.",
+    "Rareté : Les Sables-d'Olonne à 30 km."
+   ],
+   "alertes": [
+    {
+     "code": "non_constructible",
+     "libelle": "Annoncé non constructible"
+    },
+    {
+     "code": "acces_route",
+     "libelle": "Accès voie mentionné"
+    },
+    {
+     "code": "abri",
+     "libelle": "Construction légère / bâtiment existant"
+    },
+    {
+     "code": "zone_annoncee",
+     "libelle": "Zone N annoncée au PLU",
+     "zone": "N"
+    }
+   ],
+   "urbanisme": {
+    "parcelle_idu": "85294000ZR0155",
+    "section": "ZR",
+    "contenance_m2": 771.0,
+    "zone_plu": "Nj2",
+    "type_zone": "N",
+    "doc_urbanisme": "PLU",
+    "dist_zone_u_m": 80.0,
+    "dist_zone_au_m": 234.0,
+    "oap_proche_m": 188,
+    "prescriptions": [],
+    "servitudes": [
+     "PPR naturel (inondation, mouvement de terrain...)"
+    ]
+   },
+   "environnement": {
+    "natura2000": 0,
+    "znieff": 1,
+    "ppr_inondation": [
+     "PPRL-Bassin du Lay"
+    ],
+    "azi": [
+     "Atlas des Zones Inondables du Lay aval",
+     "ASM "
+    ],
+    "risques_commune": [
+     "Inondation",
+     "Par une crue à débordement lent de cours d'eau",
+     "Par submersion marine",
+     "Mouvement de terrain",
+     "Recul du trait de côte et de falaises",
+     "Tassements différentiels",
+     "Séisme",
+     "Feu de forêt",
+     "Phénomène lié à l'atmosphère",
+     "Neige et pluies verglaçantes",
+     "Radon",
+     "Transport de marchandises dangereuses"
+    ],
+    "dist_littoral_km": 0.1,
+    "agglo_proche": "Les Sables-d'Olonne",
+    "dist_agglo_km": 29.9,
+    "dist_route_m": 5.0,
+    "nature_route": "Route empierrée"
+   },
+   "dvf": {
+    "niveau": "departement",
+    "n": 43,
+    "p25_m2": 0.26,
+    "mediane_m2": 0.32,
+    "p75_m2": 0.49,
+    "ventes": [
+     {
+      "id_mutation": "2022-1423833",
+      "code_insee": "85294",
+      "date": "2022-07-08",
+      "valeur": 5000.0,
+      "surface_m2": 5118.0,
+      "prix_m2": 0.977,
+      "typologie": "bois",
+      "nature": "futaies rÃ©sineuses",
+      "section": "ZM",
+      "id_parcelle": "85294000ZM0354",
+      "lat": 46.355465,
+      "lon": -1.47129
+     }
+    ]
+   },
+   "erreurs_enrichissement": [],
+   "note": "",
+   "suivi": "",
+   "favori": false,
+   "adresse_saisie": "",
+   "contact": {
+    "type": "pro",
+    "nom": null,
+    "agence": "CENTURY 21 Côte de Lumière",
+    "telephone": "02 51 30 23 35",
+    "email": null,
+    "adresse": "85360 LA TRANCHE SUR MER",
+    "site": "https://www.century21-cdl-la-tranche.com/mentions_legales/",
+    "frais_charge": "seller"
+   },
+   "honoraires": {
+    "pct": null,
+    "montant": null,
+    "net": null,
+    "charge": "vendeur",
+    "bareme": null,
+    "site_bareme": "https://www.century21-cdl-la-tranche.com/mentions_legales/"
+   }
+  },
+  {
    "id": "bienici:apimo-87569900",
    "source": "bienici",
    "url": "https://www.bienici.com/annonce/vente/apimo-87569900",
@@ -6390,7 +6546,7 @@
    "photo_url": "https://file.bienici.com/photo/apimo-87569900_media.apimo.pro_cache_f76838f91877909c6d008fb5a4efcfed_85828b8017_1448-original.jpg",
    "date_publication": "2026-11-08",
    "premiere_vue": "2026-11-09T04:54:42+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 7900.0,
    "historique_prix": [
     {
@@ -6600,7 +6756,7 @@
    "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/60/47/L2JpZW5zLzMzNjg5NTE1L3g2YTdmNzUzYTQ3NDA4PzIwMjYxMjEyMDUxNTA0_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-10-16T07:34:11+00:00",
-   "derniere_vue": "2026-12-16T04:55:12+00:00",
+   "derniere_vue": "2026-12-17T04:55:19+00:00",
    "prix_initial": 9700.0,
    "historique_prix": [
     {
@@ -6847,7 +7003,7 @@
    "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.immo-facile.com/49/01/L29mZmljZTcvbGFkcmVzc2VBYzMtMzQwL2NhdGFsb2cvaW1hZ2VzL3ByX3dlYi8xLzQvMS81LzAvMC84LzIvMTQxNTAwODJhLmpwZz9EQVRFTUFKPTE0LzEwLzIwMjUtMTc6NTY6MzImMjAyNjEyMTUwNjIzMzM_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-10-14T08:54:16+00:00",
-   "derniere_vue": "2026-12-16T04:53:53+00:00",
+   "derniere_vue": "2026-12-17T04:54:01+00:00",
    "prix_initial": 9475.0,
    "historique_prix": [
     {
@@ -7099,7 +7255,7 @@
    "photo_url": "https://file.bienici.com/photo/ag340369-540715148_photos.ubiflow.net_340369_540715148_photos_1.jpg_INSOON_EB_5512801818_20261130125525",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:40+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 8500.0,
    "historique_prix": [
     {
@@ -7293,7 +7449,7 @@
    "photo_url": "https://file.bienici.com/photo/immo-facile-59356553_media.immo-facile.com_office20_ablimm832052022_catalog_images_pr_p_5_9_3_5_6_5_5_3_59356553a.jpg_DATEMAJ_13_10_2025-16_40_51",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:47+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 6500.0,
    "historique_prix": [
     {
@@ -7569,7 +7725,7 @@
    "photo_url": "https://file.bienici.com/photo/iad-france-2090790_images.playiad.com_property_broadcast_2026_08_14_01a001181a9227d59ff89d1097d5e1ff.jpg",
    "date_publication": "2026-11-04",
    "premiere_vue": "2026-11-05T04:54:40+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 9700.0,
    "historique_prix": [
     {
@@ -7821,7 +7977,7 @@
    "photo_url": "https://file.bienici.com/photo/safti-1-1700741_cdn.safti.fr_bien-photo_71_00_1700741_a063858d1686e099d6c62f6a3609c80ddc104956_rg-2.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-11-11T04:53:35+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 10000.0,
    "historique_prix": [
     {
@@ -8084,7 +8240,7 @@
    "photo_url": "https://img.paruvendu.fr/media_ext/_https_/photos.ubiflow.net/ee/fe/LzM0MDM2OS81NDA3MTUxNDgvcGhvdG9zLzEuanBnPzIwMjYxMjA5MTM0MjI5_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-10-14T08:54:38+00:00",
-   "derniere_vue": "2026-12-16T04:54:12+00:00",
+   "derniere_vue": "2026-12-17T04:54:19+00:00",
    "prix_initial": 8500.0,
    "historique_prix": [
     {
@@ -8415,7 +8571,7 @@
    "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.studio-net.fr/6f/cf/L2JpZW5zLzMzMjQ5MjY5L3g2YjAwMmQwN2VhM2MxPzIwMjYxMTIxMDY1MDI3_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-10-16T07:33:41+00:00",
-   "derniere_vue": "2026-12-16T04:54:54+00:00",
+   "derniere_vue": "2026-12-17T04:55:01+00:00",
    "prix_initial": 5550.0,
    "historique_prix": [
     {
@@ -8507,7 +8663,7 @@
    "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/25/ea/L21lZGlhLXBhL1dJMTcvOC8wL1dJMTc4MDA1MzQwXzEuanBlZz8yMDI2MTIwMjE1MzIxOA_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-10-16T07:33:47+00:00",
-   "derniere_vue": "2026-12-16T04:54:50+00:00",
+   "derniere_vue": "2026-12-17T04:54:58+00:00",
    "prix_initial": 7000.0,
    "historique_prix": [
     {
@@ -8667,7 +8823,7 @@
    "photo_url": "https://img.paruvendu.fr/media_ext/_https_/media.paruvendu.fr/14/70/L21lZGlhLXBhL1dJMTYvOS83L1dJMTY5NzU2MTY5XzEuanBlZz8yMDI2MTExNTEyMDIxNA_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-10-16T07:34:26+00:00",
-   "derniere_vue": "2026-12-16T04:55:26+00:00",
+   "derniere_vue": "2026-12-17T04:55:34+00:00",
    "prix_initial": 2600.0,
    "historique_prix": [
     {
@@ -8745,7 +8901,7 @@
    "photo_url": "https://img.paruvendu.fr/_static_/communfo/img/modules/paruvenducommunfo/pic/pv_fav_90.jpg",
    "date_publication": null,
    "premiere_vue": "2026-10-16T07:34:32+00:00",
-   "derniere_vue": "2026-12-16T04:55:29+00:00",
+   "derniere_vue": "2026-12-17T04:55:37+00:00",
    "prix_initial": 2000.0,
    "historique_prix": [
     {
@@ -8910,7 +9066,7 @@
    "photo_url": "https://file.bienici.com/photo/hektor-coimmobilierlege-10463_coimmobilier.staticlbi.com_original_images_biens_2_badd73821b1aca24cf2738836bb6cbfb_photo_2a160e2b34f543ce71ac24e11949e8d9.jpg",
    "date_publication": "2026-10-08",
    "premiere_vue": "2026-10-14T08:53:39+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 8800.0,
    "historique_prix": [
     {
@@ -9092,7 +9248,7 @@
    "photo_url": "https://file.bienici.com/photo/century-21-202_2754_13558_images.century21.fr_202_2754_c21_202_2754_13558_1_FD483BDA-7DA6-4C06-BCAD-AA3BA302DC41.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:43+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 10000.0,
    "historique_prix": [
     {
@@ -9340,7 +9496,7 @@
    "photo_url": "https://file.bienici.com/photo/square-habitat-immo-facile-43502446_media.immo-facile.com_office17_sh_square_habitat_neuf_defisca_catalog_images_pr_p_4_3_5_0_2_4_4_6_43502446a.jpg_DATEMAJ_30_10_2026-15_26_16",
    "date_publication": "2026-10-30",
    "premiere_vue": "2026-10-31T04:53:58+00:00",
-   "derniere_vue": "2026-12-16T04:53:34+00:00",
+   "derniere_vue": "2026-12-17T04:53:42+00:00",
    "prix_initial": 14900.0,
    "historique_prix": [
     {
@@ -9782,7 +9938,7 @@
    "photo_url": "https://file.bienici.com/photo/safti-1-1573164_cdn.safti.fr_bien-photo_51_73_1573164_c32142f1db20082fd7451302bd0041bfc283844c_rg-4.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-10-14T08:53:55+00:00",
-   "derniere_vue": "2026-12-16T04:53:34+00:00",
+   "derniere_vue": "2026-12-17T04:53:42+00:00",
    "prix_initial": 5750.0,
    "historique_prix": [
     {
@@ -9970,7 +10126,7 @@
    "photo_url": "https://media.immobilier.notaires.fr/inotr/media/29/85019/1910161/bbe35adc_VGA.jpg",
    "date_publication": "2026-02-27",
    "premiere_vue": "2026-10-14T08:53:35+00:00",
-   "derniere_vue": "2026-12-16T04:53:32+00:00",
+   "derniere_vue": "2026-12-17T04:53:39+00:00",
    "prix_initial": 6500.0,
    "historique_prix": [
     {
@@ -10224,7 +10380,7 @@
    "photo_url": "https://media.immobilier.notaires.fr/inotr/media/7/44037/1892059/912afcd1_VGA.jpg",
    "date_publication": "2026-01-21",
    "premiere_vue": "2026-10-14T08:53:35+00:00",
-   "derniere_vue": "2026-12-16T04:53:32+00:00",
+   "derniere_vue": "2026-12-17T04:53:39+00:00",
    "prix_initial": 7800.0,
    "historique_prix": [
     {
@@ -10377,7 +10533,7 @@
    "photo_url": "https://file.bienici.com/photo/safti-1-1742070_cdn.safti.fr_bien-photo_71_42_1742070_11c486ad4cc22b7b22ca585e0f0cd97db5fcd315_g.jpg",
    "date_publication": "2026-11-17",
    "premiere_vue": "2026-11-18T04:53:46+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 8000.0,
    "historique_prix": [
     {
@@ -10477,7 +10633,7 @@
    "photo_url": "https://file.bienici.com/photo/iad-france-2027042_images.playiad.com_property_broadcast_2026_05_19_019e3f27b7bb62034dcaf7c4761a266c.jpg",
    "date_publication": "1970-01-01",
    "premiere_vue": "2026-11-05T04:54:39+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 5550.0,
    "historique_prix": [
     {
@@ -10991,7 +11147,7 @@
    "photo_url": "https://file.bienici.com/photo/safti-1-1749263_cdn.safti.fr_bien-photo_71_49_1749263_a955e5d4bc365fd085a93ca7460bf2ff6f738b02_rg.jpg",
    "date_publication": "2026-12-08",
    "premiere_vue": "2026-12-09T04:53:36+00:00",
-   "derniere_vue": "2026-12-16T04:53:34+00:00",
+   "derniere_vue": "2026-12-17T04:53:42+00:00",
    "prix_initial": 7500.0,
    "historique_prix": [
     {
@@ -11244,10 +11400,10 @@
    "ref_cadastrale": null,
    "typologie": "autre",
    "mode_vente": "gre_a_gre",
-   "photo_url": "https://img.paruvendu.fr/media_ext/photo.immonot.com/79/81/L3Bob3RvX2xiYy9qcGcvdzE3MTA0MjgyNzYwOTg4MTAzXzE3MTA0MjgyNzYxMzIvdGVycmFpbnMtZGUtbG9pc2lycy1ib2lzLWV0YW5ncy1hLXZlbmRyZS1ib3NzYXktc3VyLWNsYWlzZS0zNzI5MC1pbmRyZS1ldC1sb2lyZS01MDAwLWV1cm9zLTEwNDA3OTEtMDAxLmpwZz9yYW__/__5kPTE3OTcyODc2MjIwMDAmMjAyNjEyMTUwOTA0MjU_rct?func=crop&w=1000&gravity=auto",
+   "photo_url": "https://img.paruvendu.fr/media_ext/photo.immonot.com/70/8a/L3Bob3RvX2xiYy9qcGcvdzE3MTA0MjgyNzYwOTg4MTAzXzE3MTA0MjgyNzYxMzIvdGVycmFpbnMtZGUtbG9pc2lycy1ib2lzLWV0YW5ncy1hLXZlbmRyZS1ib3NzYXktc3VyLWNsYWlzZS0zNzI5MC1pbmRyZS1ldC1sb2lyZS01MDAwLWV1cm9zLTEwNDA3OTEtMDAxLmpwZz9yYW__/__5kPTE3OTczNzQwMjEwMDAmMjAyNjEyMTYxMDE4MTk_rct?func=crop&w=1000&gravity=auto",
    "date_publication": null,
    "premiere_vue": "2026-10-16T07:34:59+00:00",
-   "derniere_vue": "2026-12-16T04:55:47+00:00",
+   "derniere_vue": "2026-12-17T04:55:55+00:00",
    "prix_initial": 5000.0,
    "historique_prix": [
     {
@@ -11483,7 +11639,7 @@
    "photo_url": "https://media.immobilier.notaires.fr/inotr/media/29/37007/2109205/2a20be6e_VGA.jpg",
    "date_publication": "2026-11-23",
    "premiere_vue": "2026-11-24T04:53:28+00:00",
-   "derniere_vue": "2026-12-16T04:53:32+00:00",
+   "derniere_vue": "2026-12-17T04:53:39+00:00",
    "prix_initial": 8800.0,
    "historique_prix": [
     {
@@ -11709,7 +11865,7 @@
    "photo_url": "https://media.immobilier.notaires.fr/inotr/media/29/37007/2106579/410d2113_VGA.jpg",
    "date_publication": "2026-11-16",
    "premiere_vue": "2026-11-17T04:53:59+00:00",
-   "derniere_vue": "2026-12-16T04:53:32+00:00",
+   "derniere_vue": "2026-12-17T04:53:39+00:00",
    "prix_initial": 9300.0,
    "historique_prix": [
     {
@@ -11949,7 +12105,7 @@
    "photo_url": "https://file.bienici.com/photo/safti-1-1731224_cdn.safti.fr_bien-photo_71_31_1731224_3c4dabb85622be9fba3396a9a91263cd2b134c3f_rg.jpg",
    "date_publication": "2026-11-18",
    "premiere_vue": "2026-11-19T04:53:28+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 8000.0,
    "historique_prix": [
     {
@@ -12207,7 +12363,7 @@
    "photo_url": "https://file.bienici.com/photo/hektor-Abie-Immobilier-17840_abieimmobilier.staticlbi.com_original_images_biens_1_1a4d8c500a8a417496f439d05017b309_photo_ffb5a45aed7e85c46e6a6ae12561d94b.jpg",
    "date_publication": "2026-11-14",
    "premiere_vue": "2026-11-15T04:53:50+00:00",
-   "derniere_vue": "2026-12-16T04:53:33+00:00",
+   "derniere_vue": "2026-12-17T04:53:41+00:00",
    "prix_initial": 9300.0,
    "historique_prix": [
     {
@@ -12729,7 +12885,7 @@
    "departement": "37",
    "commune": "Cormery",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:56:06+00:00"
+   "derniere_vue": "2026-12-17T04:56:14+00:00"
   },
   {
    "id": "paruvendu:1294429312A1KIVHTE000",
@@ -12741,7 +12897,7 @@
    "departement": "37",
    "commune": "Rigny ussé",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:56:03+00:00"
+   "derniere_vue": "2026-12-17T04:56:10+00:00"
   },
   {
    "id": "paruvendu:1297775447A1KIVHTE000",
@@ -12753,7 +12909,7 @@
    "departement": "37",
    "commune": "Preuilly sur claise",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:55:59+00:00"
+   "derniere_vue": "2026-12-17T04:56:07+00:00"
   },
   {
    "id": "paruvendu:1297094689A1KIVHTE000",
@@ -12765,7 +12921,7 @@
    "departement": "37",
    "commune": "Vouvray",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:55:57+00:00"
+   "derniere_vue": "2026-12-17T04:56:05+00:00"
   },
   {
    "id": "paruvendu:1295728648A1KIVHTE000",
@@ -12777,7 +12933,7 @@
    "departement": "37",
    "commune": "Champigny-sur-veude",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:55:54+00:00"
+   "derniere_vue": "2026-12-17T04:56:01+00:00"
   },
   {
    "id": "paruvendu:1288749473A1KIVHTE000",
@@ -12789,7 +12945,7 @@
    "departement": "37",
    "commune": "Cinais",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:55:50+00:00"
+   "derniere_vue": "2026-12-17T04:55:58+00:00"
   },
   {
    "id": "paruvendu:1261339264A1KIVHTE000",
@@ -12801,19 +12957,19 @@
    "departement": "37",
    "commune": "Villeloin-coulangé",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:55:44+00:00"
+   "derniere_vue": "2026-12-17T04:55:52+00:00"
   },
   {
    "id": "paruvendu:1270551170A1KIVHTE000",
    "source": "paruvendu",
    "url": "https://www.paruvendu.fr/immobilier/vente/terrain/1270551170A1KIVHTE000",
-   "titre": "Annonce vente terrain terrain de 1970m2 à Villeloin coulange (37460) - ParuVendu.fr ref 992771816558",
+   "titre": "Annonce vente terrain terrain à Villeloin coulange (37460) - ParuVendu.fr ref 992771816558",
    "prix": 13000.0,
-   "surface_m2": 1970.0,
+   "surface_m2": null,
    "departement": "37",
    "commune": "Villeloin coulange",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:55:41+00:00"
+   "derniere_vue": "2026-12-17T04:55:49+00:00"
   },
   {
    "id": "paruvendu:1294735423A1KIVHTE000",
@@ -12825,7 +12981,7 @@
    "departement": "49",
    "commune": "La pellerine",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:55:24+00:00"
+   "derniere_vue": "2026-12-17T04:55:31+00:00"
   },
   {
    "id": "paruvendu:1284109777A1KIVHTE000",
@@ -12837,7 +12993,7 @@
    "departement": "49",
    "commune": "Chemille en anjou",
    "motif_exclusion": "prix_m2_trop_eleve",
-   "derniere_vue": "2026-12-16T04:55:21+00:00"
+   "derniere_vue": "2026-12-17T04:55:28+00:00"
   },
   {
    "id": "paruvendu:1296052477A1KIVHTE000",
@@ -12849,7 +13005,7 @@
    "departement": "49",
    "commune": "Morannes",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:55:17+00:00"
+   "derniere_vue": "2026-12-17T04:55:25+00:00"
   },
   {
    "id": "paruvendu:1296549888A1KIVHTE000",
@@ -12861,7 +13017,7 @@
    "departement": "49",
    "commune": "Oree d'anjou",
    "motif_exclusion": "prix_m2_trop_eleve",
-   "derniere_vue": "2026-12-16T04:55:14+00:00"
+   "derniere_vue": "2026-12-17T04:55:22+00:00"
   },
   {
    "id": "paruvendu:1288102690A1KIVHTE000",
@@ -12873,7 +13029,7 @@
    "departement": "49",
    "commune": "Noyant villages",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:55:08+00:00"
+   "derniere_vue": "2026-12-17T04:55:16+00:00"
   },
   {
    "id": "paruvendu:1296319674A1KIVHTE000",
@@ -12885,7 +13041,7 @@
    "departement": "49",
    "commune": "Villeveque",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:55:05+00:00"
+   "derniere_vue": "2026-12-17T04:55:13+00:00"
   },
   {
    "id": "paruvendu:1295992076A1KIVHTE000",
@@ -12897,7 +13053,7 @@
    "departement": "44",
    "commune": "Saint-lumine-de-clisson",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:54:48+00:00"
+   "derniere_vue": "2026-12-17T04:54:55+00:00"
   },
   {
    "id": "paruvendu:1298396522A1KIVHTE000",
@@ -12909,7 +13065,7 @@
    "departement": "44",
    "commune": "Saint philbert de grand lieu",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:54:45+00:00"
+   "derniere_vue": "2026-12-17T04:54:52+00:00"
   },
   {
    "id": "paruvendu:1292731173A1KIVHTE000",
@@ -12921,7 +13077,7 @@
    "departement": "85",
    "commune": null,
    "motif_exclusion": "prix_plancher",
-   "derniere_vue": "2026-12-16T04:54:32+00:00"
+   "derniere_vue": "2026-12-17T04:54:40+00:00"
   },
   {
    "id": "paruvendu:1292034639A1KIVHTE000",
@@ -12933,7 +13089,7 @@
    "departement": "85",
    "commune": null,
    "motif_exclusion": "prix_plancher",
-   "derniere_vue": "2026-12-16T04:54:29+00:00"
+   "derniere_vue": "2026-12-17T04:54:37+00:00"
   },
   {
    "id": "paruvendu:1291070930A1KIVHTE000",
@@ -12945,7 +13101,7 @@
    "departement": "85",
    "commune": "Saint-martin-lars-en-sainte-hermine",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:54:27+00:00"
+   "derniere_vue": "2026-12-17T04:54:35+00:00"
   },
   {
    "id": "paruvendu:1295909765A1KIVHTE000",
@@ -12957,7 +13113,7 @@
    "departement": "85",
    "commune": "Terval",
    "motif_exclusion": "prix_m2_trop_eleve",
-   "derniere_vue": "2026-12-16T04:54:24+00:00"
+   "derniere_vue": "2026-12-17T04:54:31+00:00"
   },
   {
    "id": "paruvendu:1296972298A1KIVHTE000",
@@ -12969,7 +13125,7 @@
    "departement": "85",
    "commune": "La tranche sur mer",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:54:20+00:00"
+   "derniere_vue": "2026-12-17T04:54:28+00:00"
   },
   {
    "id": "paruvendu:1295050352A1KIVHTE000",
@@ -12981,7 +13137,7 @@
    "departement": "85",
    "commune": "La roche sur yon",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:54:18+00:00"
+   "derniere_vue": "2026-12-17T04:54:25+00:00"
   },
   {
    "id": "paruvendu:1294146821A1KIVHTE000",
@@ -12993,7 +13149,7 @@
    "departement": "85",
    "commune": "Mareuil-sur-lay-dissais",
    "motif_exclusion": "surface_hors_bornes",
-   "derniere_vue": "2026-12-16T04:54:15+00:00"
+   "derniere_vue": "2026-12-17T04:54:22+00:00"
   },
   {
    "id": "paruvendu:1296134476A1KIVHTE000",
@@ -13005,7 +13161,7 @@
    "departement": "85",
    "commune": "Brem sur mer",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:54:08+00:00"
+   "derniere_vue": "2026-12-17T04:54:16+00:00"
   },
   {
    "id": "paruvendu:1292849797A1KIVHTE000",
@@ -13017,7 +13173,7 @@
    "departement": "85",
    "commune": "Vouvant",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:54:06+00:00"
+   "derniere_vue": "2026-12-17T04:54:13+00:00"
   },
   {
    "id": "paruvendu:1293030519A1KIVHTE000",
@@ -13029,7 +13185,7 @@
    "departement": "85",
    "commune": "Longeville sur mer",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:54:03+00:00"
+   "derniere_vue": "2026-12-17T04:54:10+00:00"
   },
   {
    "id": "paruvendu:1296220059A1KIVHTE000",
@@ -13041,7 +13197,7 @@
    "departement": "85",
    "commune": "La tranche sur mer",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:59+00:00"
+   "derniere_vue": "2026-12-17T04:54:07+00:00"
   },
   {
    "id": "paruvendu:1298549693A1KIVHTE000",
@@ -13053,7 +13209,7 @@
    "departement": "85",
    "commune": "Montournais",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:57+00:00"
+   "derniere_vue": "2026-12-17T04:54:04+00:00"
   },
   {
    "id": "paruvendu:1291184911A1KIVHTE000",
@@ -13065,7 +13221,7 @@
    "departement": "85",
    "commune": "Beauvoir-sur-mer",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:44+00:00"
+   "derniere_vue": "2026-12-17T04:53:55+00:00"
   },
   {
    "id": "bienici:safti-1-1724641",
@@ -13077,7 +13233,7 @@
    "departement": "37",
    "commune": "Beaumont-en-Véron",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:34+00:00"
+   "derniere_vue": "2026-12-17T04:53:42+00:00"
   },
   {
    "id": "bienici:safti-1-1660300",
@@ -13089,7 +13245,7 @@
    "departement": "37",
    "commune": "Huismes",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:34+00:00"
+   "derniere_vue": "2026-12-17T04:53:42+00:00"
   },
   {
    "id": "bienici:square-habitat-immo-facile-43154417",
@@ -13101,7 +13257,7 @@
    "departement": "37",
    "commune": "Boussay",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:34+00:00"
+   "derniere_vue": "2026-12-17T04:53:42+00:00"
   },
   {
    "id": "bienici:immo-facile-59405849",
@@ -13113,7 +13269,7 @@
    "departement": "37",
    "commune": "Noizay",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:34+00:00"
+   "derniere_vue": "2026-12-17T04:53:42+00:00"
   },
   {
    "id": "bienici:immo-facile-59405890",
@@ -13125,7 +13281,7 @@
    "departement": "37",
    "commune": "Noizay",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:34+00:00"
+   "derniere_vue": "2026-12-17T04:53:42+00:00"
   },
   {
    "id": "bienici:netty-company36775kxb-land-1445",
@@ -13137,7 +13293,7 @@
    "departement": "37",
    "commune": "Sainte-Maure-de-Touraine",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:34+00:00"
+   "derniere_vue": "2026-12-17T04:53:42+00:00"
   },
   {
    "id": "bienici:safti-1-1737391",
@@ -13149,7 +13305,7 @@
    "departement": "37",
    "commune": "Rigny-Ussé",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:34+00:00"
+   "derniere_vue": "2026-12-17T04:53:42+00:00"
   },
   {
    "id": "bienici:iad-france-2120844",
@@ -13161,7 +13317,7 @@
    "departement": "37",
    "commune": "Champigny-sur-Veude",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:34+00:00"
+   "derniere_vue": "2026-12-17T04:53:42+00:00"
   },
   {
    "id": "bienici:iad-france-2093494",
@@ -13173,7 +13329,7 @@
    "departement": "37",
    "commune": "Rigny-Ussé",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:34+00:00"
+   "derniere_vue": "2026-12-17T04:53:42+00:00"
   },
   {
    "id": "bienici:iad-france-2025773",
@@ -13185,7 +13341,7 @@
    "departement": "37",
    "commune": "Cormery",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:34+00:00"
+   "derniere_vue": "2026-12-17T04:53:42+00:00"
   },
   {
    "id": "bienici:iad-france-2151458",
@@ -13197,7 +13353,7 @@
    "departement": "37",
    "commune": "Vouvray",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:34+00:00"
+   "derniere_vue": "2026-12-17T04:53:42+00:00"
   },
   {
    "id": "bienici:ag440414-561946160",
@@ -13209,7 +13365,7 @@
    "departement": "37",
    "commune": "Preuilly-sur-Claise",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:34+00:00"
+   "derniere_vue": "2026-12-17T04:53:42+00:00"
   },
   {
    "id": "bienici:ag311656-548388734",
@@ -13221,7 +13377,7 @@
    "departement": "85",
    "commune": "La Roche-sur-Yon",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:33+00:00"
+   "derniere_vue": "2026-12-17T04:53:41+00:00"
   },
   {
    "id": "bienici:ag743447-532300976",
@@ -13233,7 +13389,7 @@
    "departement": "85",
    "commune": "Beauvoir-sur-Mer",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:33+00:00"
+   "derniere_vue": "2026-12-17T04:53:41+00:00"
   },
   {
    "id": "bienici:guy-hoquet-18-GT0130-6686",
@@ -13245,7 +13401,7 @@
    "departement": "85",
    "commune": "Fontenay-le-Comte",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:33+00:00"
+   "derniere_vue": "2026-12-17T04:53:41+00:00"
   },
   {
    "id": "bienici:immo-facile-60057112",
@@ -13257,7 +13413,7 @@
    "departement": "85",
    "commune": "Sallertaine",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:33+00:00"
+   "derniere_vue": "2026-12-17T04:53:41+00:00"
   },
   {
    "id": "bienici:safti-1-1578683",
@@ -13269,7 +13425,7 @@
    "departement": "85",
    "commune": "L'Île-d'Olonne",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:33+00:00"
+   "derniere_vue": "2026-12-17T04:53:41+00:00"
   },
   {
    "id": "bienici:safti-1-1555600",
@@ -13281,7 +13437,7 @@
    "departement": "85",
    "commune": "Les Sables-d'Olonne",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:33+00:00"
+   "derniere_vue": "2026-12-17T04:53:41+00:00"
   },
   {
    "id": "bienici:immo-facile-58580820",
@@ -13293,7 +13449,7 @@
    "departement": "44",
    "commune": "Saint-Lumine-de-Clisson",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:33+00:00"
+   "derniere_vue": "2026-12-17T04:53:41+00:00"
   },
   {
    "id": "bienici:adapt-immo-85002127649",
@@ -13305,7 +13461,7 @@
    "departement": "49",
    "commune": "Morannes",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:33+00:00"
+   "derniere_vue": "2026-12-17T04:53:41+00:00"
   },
   {
    "id": "bienici:safti-1-1657348",
@@ -13317,7 +13473,7 @@
    "departement": "49",
    "commune": "Durtal",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:33+00:00"
+   "derniere_vue": "2026-12-17T04:53:41+00:00"
   },
   {
    "id": "bienici:laforet-immo-facile-21649832",
@@ -13329,7 +13485,7 @@
    "departement": "49",
    "commune": "Chemillé-en-Anjou",
    "motif_exclusion": "surface_hors_bornes",
-   "derniere_vue": "2026-12-16T04:53:33+00:00"
+   "derniere_vue": "2026-12-17T04:53:41+00:00"
   },
   {
    "id": "bienici:iad-france-2075724",
@@ -13341,7 +13497,7 @@
    "departement": "85",
    "commune": "Mareuil-sur-Lay-Dissais",
    "motif_exclusion": "surface_hors_bornes",
-   "derniere_vue": "2026-12-16T04:53:33+00:00"
+   "derniere_vue": "2026-12-17T04:53:41+00:00"
   },
   {
    "id": "bienici:iad-france-1913835",
@@ -13353,7 +13509,7 @@
    "departement": "44",
    "commune": "Saint-Lumine-de-Clisson",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:33+00:00"
+   "derniere_vue": "2026-12-17T04:53:41+00:00"
   },
   {
    "id": "bienici:century-21-202_3601_1828",
@@ -13365,7 +13521,7 @@
    "departement": "85",
    "commune": "Les Sables-d'Olonne",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:33+00:00"
+   "derniere_vue": "2026-12-17T04:53:41+00:00"
   },
   {
    "id": "bienici:immo-facile-61797021",
@@ -13377,7 +13533,7 @@
    "departement": "44",
    "commune": "Saint-Philbert-de-Grand-Lieu",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:33+00:00"
+   "derniere_vue": "2026-12-17T04:53:41+00:00"
   },
   {
    "id": "notaires:1869425",
@@ -13389,7 +13545,7 @@
    "departement": "37",
    "commune": "Jaulnay",
    "motif_exclusion": "prix_plafond",
-   "derniere_vue": "2026-12-16T04:53:32+00:00"
+   "derniere_vue": "2026-12-17T04:53:39+00:00"
   },
   {
    "id": "paruvendu:1291057130A1KIVHTE000",
@@ -18406,23 +18562,23 @@
  "collectes": [
   {
    "source": "bienici",
-   "fin": "2026-12-16T04:53:34+00:00",
-   "vues": 65,
-   "nouvelles": 0,
+   "fin": "2026-12-17T04:53:42+00:00",
+   "vues": 66,
+   "nouvelles": 1,
    "exclues": 26,
    "erreur": null
   },
   {
    "source": "notaires",
-   "fin": "2026-12-16T04:53:32+00:00",
-   "vues": 9,
+   "fin": "2026-12-17T04:53:39+00:00",
+   "vues": 8,
    "nouvelles": 0,
    "exclues": 1,
    "erreur": null
   },
   {
    "source": "paruvendu",
-   "fin": "2026-12-16T04:56:06+00:00",
+   "fin": "2026-12-17T04:56:14+00:00",
    "vues": 39,
    "nouvelles": 0,
    "exclues": 29,
